@@ -36,18 +36,6 @@
     "fast": true
   },
   {
-    "id": "vx58qc0j",
-    "status": "paused",
-    "keywords": "Layton perdido",
-    "min_price": 0,
-    "max_price": 25,
-    "source": "ambos",
-    "lang_mode": "off",
-    "langs": [],
-    "exclude": [],
-    "fast": false
-  },
-  {
     "id": "ehd0mxzb",
     "status": "running",
     "keywords": "Layton legado",
