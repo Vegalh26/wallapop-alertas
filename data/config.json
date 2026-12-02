@@ -144,5 +144,17 @@
     "langs": [],
     "exclude": [],
     "fast": false
+  },
+  {
+    "id": "c6thcvng",
+    "status": "running",
+    "keywords": "Ashalanti",
+    "min_price": 0,
+    "max_price": 25,
+    "source": "ambos",
+    "lang_mode": "off",
+    "langs": [],
+    "exclude": [],
+    "fast": false
   }
 ]
