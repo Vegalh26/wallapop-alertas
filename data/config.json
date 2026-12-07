@@ -12,18 +12,6 @@
     "fast": false
   },
   {
-    "id": "vig65tbw",
-    "status": "paused",
-    "keywords": "Layton caja",
-    "min_price": 0,
-    "max_price": 25,
-    "source": "ambos",
-    "lang_mode": "off",
-    "langs": [],
-    "exclude": [],
-    "fast": true
-  },
-  {
     "id": "ehd0mxzb",
     "status": "running",
     "keywords": "Layton legado",
