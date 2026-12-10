@@ -131,6 +131,68 @@ main.wide{max-width:1100px}
 .rs{position:absolute;right:8px;bottom:8px;background:#f59e0b;color:#fff;border-radius:99px;padding:2px 9px;font-size:11px;font-weight:700}
 .menu button.nt{color:var(--tx)}
 .oh{margin:24px 0 12px;padding:10px 14px;border-radius:12px;background:var(--soft);border:1px dashed var(--bd);font-size:14px}.oh small{display:block;color:var(--mut);font-size:12.5px;margin-top:2px}
+
+/* ===== modo swipe (tipo Tinder) ===== */
+.swb{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;margin:0 0 12px;padding:10px 14px;text-align:left;border-radius:16px;box-shadow:0 6px 16px rgba(15,181,162,.28)}
+.swb .swi{font-size:26px;line-height:1}
+.swb .swbt{flex:1;min-width:0;display:flex;flex-direction:column}.swb b{font-size:16px}.swb small{font-size:12.5px;opacity:.9;font-weight:500}
+.swb .swn{background:rgba(255,255,255,.22);border-radius:99px;padding:3px 11px;font-weight:800;font-size:15px}
+body.swo{overflow:hidden}
+.sw{position:fixed;inset:0;z-index:8;display:flex;flex-direction:column;background:var(--bg);color:var(--tx);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);overscroll-behavior:none;touch-action:none;user-select:none;-webkit-user-select:none;outline:0}
+.swh{display:flex;align-items:center;gap:12px;max-width:480px;width:100%;margin:0 auto;padding:12px 14px 4px}
+.swx{width:40px;min-height:0;height:40px;padding:0;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--tx);border:1px solid var(--bd)}
+.swp{flex:1;height:6px;border-radius:99px;background:var(--bd);overflow:hidden}
+.swp i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));border-radius:99px;transition:width .25s}
+.swct{font-size:13px;font-weight:700;color:var(--mut);min-width:52px;text-align:right;font-variant-numeric:tabular-nums}
+.swsv{max-width:480px;width:100%;margin:0 auto;padding:0 16px;font-size:12px;color:var(--mut);min-height:20px;line-height:20px}.swsv.er{color:var(--rd);font-weight:600}
+.swst{--k:0;position:relative;flex:1;min-height:0;width:100%;max-width:480px;margin:0 auto;padding:6px 14px 0;display:flex;flex-direction:column}
+#swdeck{position:relative;flex:1;min-height:0}
+.swc{position:absolute;left:0;right:0;top:0;bottom:30px;border-radius:24px;overflow:hidden;background:var(--card);border:1px solid var(--bd);box-shadow:0 10px 30px rgba(16,24,40,.2);touch-action:none;will-change:transform;transform-origin:50% 90%;transition:transform .3s cubic-bezier(.2,.8,.3,1.12),opacity .2s}
+.swc.dg{transition:none}
+.swst.dr .swc[data-p="1"]{transition:none}
+.swc[data-p="0"]{z-index:4;cursor:grab}.swc[data-p="0"].dg{cursor:grabbing}
+.swc[data-p="1"]{z-index:3;transform:translateY(calc(14px - 14px*var(--k))) scale(calc(.95 + .05*var(--k)))}
+.swc[data-p="2"]{z-index:2;transform:translateY(28px) scale(.9)}
+.swc[data-p="3"]{z-index:1;transform:translateY(28px) scale(.9);opacity:0}
+.swc[data-p="out"]{z-index:6;pointer-events:none;transition:transform .34s cubic-bezier(.3,.7,.4,1),opacity .18s .16s}
+.swm{position:absolute;inset:0;background:linear-gradient(135deg,var(--soft),var(--bd))}
+.swm img{width:100%;height:100%;object-fit:cover;display:block;-webkit-user-drag:none;pointer-events:none}
+.swm.noimg::after{content:"🛍️";position:absolute;inset:0;display:grid;place-items:center;font-size:72px;opacity:.5}
+.swtint{position:absolute;inset:0;opacity:0;pointer-events:none}
+.swtop{position:absolute;left:12px;right:12px;top:12px;display:flex;gap:6px;flex-wrap:wrap;align-items:flex-start;z-index:1}
+.swpl,.rsv{border-radius:99px;padding:2px 10px;font-size:11.5px;font-weight:700;color:#fff}.swpl.pw{background:var(--ac2)}.swpl.pv{background:var(--vi)}.rsv{background:#f59e0b}
+.swtop .cho,.swtop .baj{font-size:11.5px;padding:2px 10px}
+.swlk{margin-left:auto;background:rgba(0,0,0,.62);color:#fff;border-radius:99px;padding:4px 12px;font-size:12.5px;font-weight:600;text-decoration:none;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.swinfo{position:absolute;left:0;right:0;bottom:0;padding:72px 18px 18px;color:#fff;background:linear-gradient(to top,rgba(0,0,0,.9) 22%,rgba(0,0,0,.55) 62%,transparent)}
+.swpr{font-size:30px;font-weight:800;line-height:1.1;letter-spacing:-.01em}.swpr s{font-size:16px;font-weight:500;opacity:.7;margin-left:8px}
+.swnm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:17px;font-weight:600;line-height:1.25;margin-top:6px;word-break:break-word}
+.swinfo small{display:block;margin-top:8px;font-size:12.5px;opacity:.85}
+.sts{position:absolute;top:58px;padding:2px 14px;border:4px solid;border-radius:12px;font-size:26px;font-weight:900;letter-spacing:.05em;background:rgba(255,255,255,.93);opacity:0;pointer-events:none;z-index:2;white-space:nowrap}
+.stg{left:18px;color:#b45309;border-color:#d97706;transform:rotate(-14deg)}
+.stq{right:18px;color:#d12f35;border-color:var(--rd);transform:rotate(14deg)}
+.stl{left:50%;top:44%;color:#475467;border-color:#667085;font-size:22px;transform:translateX(-50%)}
+.swend{position:absolute;left:14px;right:14px;top:6px;bottom:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px;z-index:5;overflow:auto}
+.swend .big{font-size:56px;line-height:1}.swend h2{font-size:22px;margin:8px 0 0}.swend p{margin:0;color:var(--mut);font-size:14px}
+.swsum{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;margin:16px 0 8px}
+.swsum div{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 6px;box-shadow:var(--sh)}.swsum b{display:block;font-size:26px}.swsum span{font-size:12px;color:var(--mut)}
+.swend button{width:100%;margin-top:8px}
+.swa{display:flex;justify-content:center;align-items:flex-start;gap:14px;padding:4px 14px 6px}
+.swa .c{display:flex;flex-direction:column;align-items:center;gap:5px;width:72px}
+.swa .c.s{padding-top:10px}
+.swa button{position:relative;min-height:0;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1.5px solid var(--bd);box-shadow:var(--sh);line-height:1;transition:transform .12s,opacity .2s}
+.swa .big{width:68px;height:68px}.swa .sm{width:48px;height:48px}
+.swa .no{color:var(--rd);border-color:var(--rd)}.swa .ok{color:#d97706;border-color:#f59e0b}.swa .lt{color:var(--mut)}
+.swa button:disabled{opacity:.35;box-shadow:none}
+.swa .n{position:absolute;top:-5px;right:-5px;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:var(--tx);color:var(--bg);font-size:12px;font-weight:700;display:grid;place-items:center}
+.swa .lb{font-size:12px;color:var(--mut)}
+.swhint{text-align:center;font-size:12px;color:var(--mut);margin:0 0 10px;padding:0 14px}.swhint .kb{display:none}
+@media(hover:hover){.swhint .kb{display:inline}}
+.swx:focus-visible,.swa button:focus-visible,.swb:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@keyframes swg{0%,100%{transform:none}25%{transform:translateX(26px) rotate(3deg)}75%{transform:translateX(-26px) rotate(-3deg)}}
+.swc.wig{animation:swg 1s .6s ease-in-out}
+@media(prefers-reduced-motion:reduce){.swc,.swc[data-p="out"],.swp i{transition:none!important}.swc.wig{animation:none}}
+@media(max-height:620px){.swa .big{width:56px;height:56px}.swa .sm{width:42px;height:42px}.swhint{display:none}.swpr{font-size:24px}}
 </style></head><body><main>
 
 <section id="lock" class="lock hide"><div class="logo">🤖</div><h1>Wallapop Bots</h1><p class="sub">Alertas de Wallapop y Vinted</p>
@@ -168,10 +230,23 @@ main.wide{max-width:1100px}
   <div id="list"></div>
  </div>
  <div id="tabStats" class="hide"><div class="frow"><div class="fl" id="sfl"></div></div><div id="statsBody"></div></div>
- <div id="tabFeed" class="hide"><div class="frow"><div class="fl" id="fl"></div><div class="mw"><button class="g" id="mbtn" onclick="toggleMenu()" aria-label="Más opciones" title="Más opciones">⋯</button><div class="menu hide" id="menu"></div></div></div><div class="srow"><input id="q" type="search" placeholder="🔎 Buscar en los anuncios…" autocomplete="off" autocapitalize="off" oninput="qIn(this.value)"><select id="so" onchange="soCh(this.value)" aria-label="Ordenar"><option value="new">Más recientes</option><option value="pa">Precio: de menor a mayor</option><option value="pd">Precio: de mayor a menor</option><option value="ch">🔥 Mayor descuento</option></select></div><div class="grid" id="grid"></div><div id="old"></div></div>
+ <div id="tabFeed" class="hide"><div class="frow"><div class="fl" id="fl"></div><div class="mw"><button class="g" id="mbtn" onclick="toggleMenu()" aria-label="Más opciones" title="Más opciones">⋯</button><div class="menu hide" id="menu"></div></div></div><div class="srow"><input id="q" type="search" placeholder="🔎 Buscar en los anuncios…" autocomplete="off" autocapitalize="off" oninput="qIn(this.value)"><select id="so" onchange="soCh(this.value)" aria-label="Ordenar"><option value="new">Más recientes</option><option value="pa">Precio: de menor a mayor</option><option value="pd">Precio: de mayor a menor</option><option value="ch">🔥 Mayor descuento</option></select></div><div id="swb"></div><div class="grid" id="grid"></div><div id="old"></div></div>
  <p class="foot">Se bloquea solo tras 2 h sin usar</p>
 </div>
 </section></main><div id="m"></div>
+<div id="sw" class="sw hide" role="dialog" aria-modal="true" aria-label="Modo swipe" tabindex="-1">
+<div class="swh"><button class="swx" aria-label="Cerrar modo swipe" onclick="swClose()"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="swp"><i id="swbar"></i></div><span class="swct" id="swct"></span></div>
+<div class="swsv" id="swsv"></div>
+<div class="swst" id="swst"><div id="swdeck"></div><div class="swend hide" id="swend"></div></div>
+<div class="swa">
+ <div class="c s"><button class="sm lt" id="swun" aria-label="Deshacer" onclick="swUndo()"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button><span class="lb">Deshacer</span></div>
+ <div class="c"><button class="big no" id="swno" aria-label="Quitar este anuncio" onclick="swBtn('del')"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span class="n hide" id="swbn"></span></button><span class="lb">Quitar</span></div>
+ <div class="c s"><button class="sm lt" id="swlt" aria-label="Dejar para luego" onclick="swBtn('skip')"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg><span class="n hide" id="swln"></span></button><span class="lb">Luego</span></div>
+ <div class="c"><button class="big ok" id="swok" aria-label="Guardar en favoritos" onclick="swBtn('fav')"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><span class="n hide" id="swfn"></span></button><span class="lb">Guardar</span></div>
+</div>
+<p class="swhint">Desliza la tarjeta: ← quitar · → guardar · ↑ luego<span class="kb"> · teclado: flechas y Z para deshacer</span></p>
+<div class="sr" id="swlive" aria-live="polite"></div>
+</div>
 <div id="mod" class="mod hide" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="box"><h3 id="mt"></h3><p id="mb"></p><div class="row"><button class="g" id="mno">Cancelar</button><button class="d" id="mok">Borrar</button></div></div></div>
 <script>
 const $=s=>document.querySelector(s),enc=new TextEncoder(),dec=new TextDecoder();
@@ -193,7 +268,7 @@ function msg(t,e){const m=$("#m");clearTimeout(mt);if(!t){m.classList.remove("sh
 function showLock(){setTab("bots");clearTimeout(idle);TOK="";cfg=[];cfgOk=false;favs=[];stats={};$("#app").classList.add("hide");$("#lock").classList.remove("hide");
  const s=store();$("#first").classList.toggle("hide",!!s);$("#again").classList.toggle("hide",!s);$("#forget").classList.toggle("hide",!s);$("#lm").textContent="";
  $("#pin1").value=$("#pin2").value="";if(!s){const g=location.hostname.endsWith(".github.io")?location.hostname.split(".")[0]+"/"+(location.pathname.split("/")[1]||""):"";$("#repo").value=g;$("#tok").value=""}}
-function lock(){showLock()}
+function lock(){swHide();showLock()}
 function ask(title,msg,ok){return new Promise(res=>{
  const o=$("#mod"),yes=$("#mok"),no=$("#mno"),prev=document.activeElement;
  $("#mt").textContent=title;$("#mb").textContent=msg;yes.textContent=ok||"Aceptar";o.classList.remove("hide");no.focus();
@@ -392,7 +467,7 @@ function renderFeed(){if(tab=="stats"){renderStats();return}const A=tab=="arch",
  cur.sort(cmpSo);old.forEach(g=>g.it.sort(cmpSo));
  const em=pool.length?["🔍","Sin resultados","Prueba con otra búsqueda o quita algún filtro."]:F?["⭐","Aún no tienes favoritos","Toca la ☆ de un anuncio para guardarlo aquí."]:A?["🗄","Nada archivado","Aquí van los anuncios de los bots que borres."]:["✨","Aún no hay novedades","Cuando el bot encuentre anuncios aparecerán aquí."];
  $("#grid").innerHTML=cur.length?cols(cur.map(pin)):old.size?"":'<div class="card empty"><div class="big">'+em[0]+'</div><b>'+em[1]+'</b><br>'+em[2]+'</div>';
- $("#old").innerHTML=[...old.values()].map(g=>`<div class="oh">🕘 <b>${esc(g.kw)}</b> · bot anterior<small>${esc(fLabel(g.f))}</small></div><div class="grid">${cols(g.it.map(pin))}</div>`).join("")}
+ $("#old").innerHTML=[...old.values()].map(g=>`<div class="oh">🕘 <b>${esc(g.kw)}</b> · bot anterior<small>${esc(fLabel(g.f))}</small></div><div class="grid">${cols(g.it.map(pin))}</div>`).join("");swOffer(L,sd,favSet,F)}
 async function saveFeed(items){const b={message:"limpiar novedades [skip ci]",content:btoa(unescape(encodeURIComponent(JSON.stringify({items}))))};if(feedSha)b.sha=feedSha;
  const r=await fetch(apiF(),{method:"PUT",headers:hd(),body:JSON.stringify(b)});
  if(!r.ok){msg("No se pudo guardar ("+r.status+"). Recargando…",1);await loadFeed(true);return false}
@@ -433,5 +508,141 @@ function cancelEdit(){ed=null;$("#kw").value="";$("#mn").value=0;$("#mx").value=
 function tog(i){if(ed!==null)cancelEdit();cfg[i].status=cfg[i].status=="paused"?"running":"paused";push("pausar/reanudar")}
 async function del(i){if(ed!==null)cancelEdit();const b=cfg[i];if(!b)return;if(await ask("¿Borrar este bot?","Se eliminará «"+b.keywords+"» y dejarás de recibir sus avisos. Sus anuncios pasarán a Novedades › Archivados.","Borrar")){const j=cfg.indexOf(b);if(j<0)return;cfg.splice(j,1);push("borrar bot")}}
 document.addEventListener("keydown",e=>{if(e.key=="Enter"){if(!$("#lock").classList.contains("hide"))enter();else if(document.activeElement&&["kw","mn","mx","ex"].includes(document.activeElement.id))add()}});
+/* ================= Modo swipe (tipo Tinder): ← quitar · → guardar en favoritos · ↑ luego =================
+   Las decisiones se acumulan y se suben al repo por lotes (data/favorites.json y data/results.json). */
+let SW=null,swQ=Promise.resolve();
+const swK=x=>String(x.kw).toLowerCase()+"\u0001"+x.id,swRM=()=>matchMedia("(prefers-reduced-motion:reduce)").matches,
+ swCnt=S=>{let d=0,f=0;S.intent.forEach(v=>{if(v=="del")d++;else if(v=="fav")f++});return{del:d,fav:f}},
+ swPend=S=>S.items.filter(x=>(S.intent.get(swK(x))||null)!==(S.applied.get(swK(x))||null));
+/* botón de entrada, se pinta desde renderFeed() con la lista ya filtrada */
+function swOffer(L,sd,favSet,F){const el=$("#swb");if(!el)return;
+ const rev=(F?[]:L.filter(x=>!sd(x)&&!favSet.has(x.u))).sort(cmpSo);window.swPool_=rev;
+ el.innerHTML=rev.length?`<button class="swb" onclick="swOpen()"><span class="swi">🃏</span><span class="swbt"><b>Modo swipe</b><small>Desliza para quitar o guardar</small></span><span class="swn">${rev.length}</span></button>`:""}
+function swOpen(){const pool=(window.swPool_||[]).slice();if(!pool.length)return;
+ SW={items:pool,deck:pool.slice(),i:0,intent:new Map(),applied:new Map(),hist:[],skipped:[],map:new Map(),tm:0,saving:false,err:false,fails:0,wig:false};
+ let first=false;try{first=!localStorage.getItem("wbsw");localStorage.setItem("wbsw","1")}catch(e){}
+ SW.wig=first&&!swRM();
+ $("#swdeck").innerHTML="";$("#swst").style.setProperty("--k",0);
+ const o=$("#sw");o.classList.remove("hide");document.body.classList.add("swo");o.focus();
+ swSync();swUi();if(TOK)bump()}
+function swHide(){const o=$("#sw");if(o)o.classList.add("hide");document.body.classList.remove("swo")}
+function swClose(){const S=SW;if(!S)return;swHide();clearTimeout(S.tm);S.map.forEach(e=>e.remove());S.map.clear();
+ /* vista optimista: lo quitado o guardado desaparece ya, sin esperar al repo */
+ const gone=new Set();S.items.forEach(x=>{if(S.intent.get(swK(x)))gone.add(swK(x))});
+ if(gone.size){feed=feed.filter(y=>!gone.has(swK(y)));
+  S.items.forEach(x=>{if(S.intent.get(swK(x))=="fav"&&!favs.some(f=>f.u==x.u))favs=[{...x,fav:Math.floor(Date.now()/1000)},...favs]})}
+ renderFeed();
+ swFlush(S).then(()=>{const c=swCnt(S);if(S.err)msg("No se pudo guardar. Reintentando…",1);else if(c.del+c.fav)msg("Listo: "+c.del+" quitados · "+c.fav+" guardados ✓")})}
+function swCardEl(x,idx){const w=x.p!="Vinted",im=safe(x.im),el=document.createElement("div"),
+ cs=String(x.lg||"").split(",").filter(Boolean),fl=cs.map(c=>c=="?"?"🌐?":lflag(c)).join(" ");
+ el.className="swc";el.dataset.p="3";el.dataset.i=idx;
+ el.innerHTML=`<div class="swm${im?"":" noimg"}">${im?`<img alt="" draggable="false" referrerpolicy="no-referrer" src="${esc(im)}" onerror="this.parentNode.classList.add('noimg');this.remove()">`:""}</div><div class="swtint"></div>
+<div class="swtop"><span class="swpl ${w?"pw":"pv"}">${w?"Wallapop":"Vinted"}</span>${x.ch?`<span class="cho">🔥 −${+x.ch}%</span>`:""}${x.pa?`<span class="baj">📉 −${Math.round((1-x.pr/x.pa)*100)}%</span>`:""}${x.st=="reserved"?'<span class="rsv">Reservado</span>':""}<a class="swlk" href="${esc(safe(x.u)||"#")}" target="_blank" rel="noopener" onpointerdown="event.stopPropagation()">Ver anuncio ↗</a></div>
+<div class="swinfo"><div class="swpr">${eur(x.pr)}${+x.pa?`<s>${eur(x.pa)}</s>`:""}</div><b class="swnm">${esc(x.n)}</b><small>${esc(x.kw)} · ${ago(x.t)}${fl?" · "+fl:""}</small></div>
+<span class="sts stg">GUARDAR</span><span class="sts stq">QUITAR</span><span class="sts stl">LUEGO</span>`;
+ swBind(el);return el}
+/* mantiene en pantalla la tarjeta actual y las 3 siguientes (la última invisible, para precargar su foto) */
+function swSync(){const S=SW,dk=$("#swdeck"),n=S.deck.length;
+ for(let j=0;j<4&&S.i+j<n;j++){const idx=S.i+j;let el=S.map.get(idx);
+  if(!el){el=swCardEl(S.deck[idx],idx);S.map.set(idx,el);dk.appendChild(el);if(j==0&&S.wig){S.wig=false;el.classList.add("wig")}}
+  el.dataset.p=j}
+ for(const [idx,el] of [...S.map])if(idx<S.i||idx>S.i+3){el.remove();S.map.delete(idx)}
+ $("#swend").classList.toggle("hide",S.i<n)}
+function swBind(el){let d=null;
+ el.addEventListener("pointerdown",e=>{if(el.dataset.p!=="0"||e.button>0)return;
+  el.classList.remove("wig");d={id:e.pointerId,x0:e.clientX,y0:e.clientY,dx:0,dy:0,t:[]};
+  try{el.setPointerCapture(e.pointerId)}catch(_){}el.classList.add("dg");$("#swst").classList.add("dr")});
+ el.addEventListener("pointermove",e=>{if(!d||e.pointerId!==d.id)return;
+  d.dx=e.clientX-d.x0;d.dy=e.clientY-d.y0;const now=performance.now();d.t.push([now,d.dx,d.dy]);while(d.t.length>2&&now-d.t[0][0]>100)d.t.shift();
+  swDrag(el,d.dx,d.dy)});
+ const end=e=>{if(!d||e.pointerId!==d.id)return;const {dx,dy,t}=d;d=null;el.classList.remove("dg");$("#swst").classList.remove("dr");
+  let vx=0,vy=0;if(t.length>1){const a=t[0],b=t[t.length-1],dt=Math.max(1,b[0]-a[0]);vx=(b[1]-a[1])/dt;vy=(b[2]-a[2])/dt}
+  const TH=Math.min(110,innerWidth*.26);let act=null;
+  if(e.type!="pointercancel"){
+   if(Math.abs(dy)>Math.abs(dx)*1.2){if(dy<-TH*.8||(vy<-.6&&dy<-30))act="skip"}
+   else if(dx>TH||(vx>.6&&dx>30))act="fav";else if(dx<-TH||(vx<-.6&&dx<-30))act="del"}
+  if(act)swDecide(act,dx,dy);else swReset(el)};
+ el.addEventListener("pointerup",end);el.addEventListener("pointercancel",end);
+ el.addEventListener("animationend",()=>el.classList.remove("wig"))}
+function swDrag(el,dx,dy){const T=110,ax=Math.abs(dx),ay=Math.abs(dy),v=ay>ax*1.2,
+ g=v?0:Math.min(1,Math.max(0,dx/T)),q=v?0:Math.min(1,Math.max(0,-dx/T)),l=v?Math.min(1,Math.max(0,-dy/T)):0;
+ el.style.transform=`translate(${dx}px,${dy}px) rotate(${Math.max(-18,Math.min(18,dx/14))}deg)`;
+ el.querySelector(".stg").style.opacity=g;el.querySelector(".stq").style.opacity=q;el.querySelector(".stl").style.opacity=l;
+ const t=el.querySelector(".swtint");t.style.background=g>=q&&g>=l?"#f59e0b":q>=l?"#e5484d":"#667085";t.style.opacity=Math.max(g,q,l)*.28;
+ $("#swst").style.setProperty("--k",Math.min(1,Math.max(ax,ay)/150))}
+function swReset(el){el.style.transform="";["stg","stq","stl"].forEach(c=>el.querySelector("."+c).style.opacity=0);el.querySelector(".swtint").style.opacity=0;$("#swst").style.setProperty("--k",0)}
+function swBtn(a){const S=SW;if(S&&S.i<S.deck.length)swDecide(a,0,0)}
+function swDecide(act,dx,dy){const S=SW;if(!S||S.i>=S.deck.length)return;
+ const x=S.deck[S.i],el=S.map.get(S.i);S.hist.push({i:S.i,act,x});
+ if(act=="skip")S.skipped.push(x);else S.intent.set(swK(x),act);
+ if(el){S.map.delete(S.i);const W=Math.max(innerWidth,600);
+  el.querySelector(act=="fav"?".stg":act=="del"?".stq":".stl").style.opacity=1;
+  el.dataset.p="out";
+  el.style.transform=`translate(${act=="fav"?W:act=="del"?-W:dx}px,${act=="skip"?-innerHeight:dy+40}px) rotate(${act=="fav"?22:act=="del"?-22:0}deg)`;el.style.opacity="0";
+  setTimeout(()=>el.remove(),swRM()?0:420)}
+ S.i++;$("#swst").style.setProperty("--k",0);swSync();swUi();swSched();
+ if(TOK)bump();if(navigator.vibrate)navigator.vibrate(8)}
+function swUndo(){const S=SW,h=S&&S.hist.pop();if(!h)return;
+ if(h.act=="skip"){const j=S.skipped.lastIndexOf(h.x);if(j>=0)S.skipped.splice(j,1)}else S.intent.delete(swK(h.x));
+ document.querySelectorAll('.swc[data-p="out"]').forEach(e=>{if(+e.dataset.i==h.i)e.remove()});
+ S.i=h.i;swSync();const el=S.map.get(S.i);
+ if(el){const W=Math.max(innerWidth,600);el.style.transition="none";
+  el.style.transform=`translate(${h.act=="fav"?W:h.act=="del"?-W:0}px,${h.act=="skip"?-innerHeight*.6:0}px) rotate(${h.act=="fav"?20:h.act=="del"?-20:0}deg)`;el.style.opacity="0";
+  void el.offsetWidth;el.style.transition="";el.style.transform="";el.style.opacity=""}
+ swUi();swSched()}
+function swReview(){const S=SW;S.deck=S.skipped.slice();S.skipped=[];S.i=0;S.hist=[];S.map.forEach(e=>e.remove());S.map.clear();swSync();swUi()}
+function swUi(){const S=SW,n=S.deck.length,end=S.i>=n,c=swCnt(S),x=S.deck[S.i];
+ $("#swbar").style.width=(n?Math.min(100,S.i/n*100):0)+"%";$("#swct").textContent=(end?n:S.i+1)+" / "+n;
+ [["#swbn",c.del],["#swfn",c.fav],["#swln",S.skipped.length]].forEach(([s,v])=>{const e=$(s);e.textContent=v;e.classList.toggle("hide",!v)});
+ $("#swno").disabled=$("#swok").disabled=$("#swlt").disabled=end;$("#swun").disabled=!S.hist.length;
+ $("#swlive").textContent=end?"Has terminado la ronda":"Anuncio "+(S.i+1)+" de "+n+": "+x.n+", "+eur(x.pr);
+ if(end)swEnd();swSt(S)}
+function swEnd(){const S=SW,c=swCnt(S),k=S.skipped.length;
+ $("#swend").innerHTML=`<div class="big">${k?"🃏":"🎉"}</div><h2>${k?"Ronda terminada":"Todo revisado"}</h2><p>Resumen de esta sesión</p>
+<div class="swsum"><div><b>${c.del}</b><span>quitados</span></div><div><b>${c.fav}</b><span>guardados</span></div><div><b>${k}</b><span>para luego</span></div></div>
+${k?`<button onclick="swReview()">Repasar los ${k} pendientes</button>`:""}${c.fav?`<button class="g" onclick="swClose();setTab('fav')">⭐ Ver favoritos</button>`:""}<button class="g" onclick="swClose()">Volver a novedades</button>`}
+function swSt(S){if(S!==SW)return;const e=$("#swsv"),n=swPend(S).length;e.className="swsv"+(S.err?" er":"");
+ e.textContent=S.err?"⚠ No se pudo guardar. Reintentando…":S.saving?"Guardando…":n?"Cambios pendientes…":S.applied.size?"Todo guardado ✓":""}
+function swSched(){const S=SW;clearTimeout(S.tm);if(swPend(S).length>=6)swFlush(S);else S.tm=setTimeout(()=>swFlush(S),2200);swSt(S)}
+/* ---- guardado por lotes: siempre sobre lo último que haya en el repo, con reintentos ---- */
+function swFlush(S){clearTimeout(S.tm);swQ=swQ.then(()=>swRun(S)).catch(()=>{});return swQ}
+async function swEdit(name,fn,txt){
+ for(let n=0;n<3;n++){const r=await fetch(apiD(name),{headers:hd(),cache:"no-store"});let items=[],sha=null;
+  if(r.status!=404){if(!r.ok)return false;const j=await r.json();sha=j.sha;items=(rd(j)||{}).items||[]}
+  const next=fn(items);if(next===items)return{items,sha};
+  const b={message:txt,content:btoa(unescape(encodeURIComponent(JSON.stringify({items:next}))))};if(sha)b.sha=sha;
+  const w=await fetch(apiD(name),{method:"PUT",headers:hd(),body:JSON.stringify(b)});
+  if(w.ok)return{items:next,sha:(await w.json()).content.sha};
+  if(w.status!=409&&w.status!=422)return false}
+ return false}
+async function swRun(S){const ch=swPend(S);
+ if(!ch.length){S.saving=false;S.err=false;swSt(S);return}
+ S.saving=true;S.err=false;swSt(S);
+ const snap=new Map(ch.map(x=>[swK(x),S.intent.get(swK(x))||null])),have=x=>S.applied.get(swK(x))||null,
+  wn=y=>snap.has(swK(y))?snap.get(swK(y)):(S.intent.get(swK(y))||null);
+ try{
+  const rf=await swEdit("favorites",items=>{let out=items,chg=false;
+   for(const x of ch){const w=snap.get(swK(x)),h=have(x),has=out.some(f=>f.u==x.u);
+    if(w=="fav"&&!has){out=[{...x,fav:Math.floor(Date.now()/1000)},...out];chg=true}
+    else if(w!="fav"&&h=="fav"&&has&&!S.items.some(y=>y!==x&&y.u==x.u&&wn(y)=="fav")){out=out.filter(f=>f.u!=x.u);chg=true}}
+   if(out.length>500){out=out.slice(0,500);chg=true}
+   return chg?out:items},"favoritos [skip ci]");
+  if(!rf)throw 0;favs=rf.items;favSha=rf.sha;
+  const rr=await swEdit("results",items=>{let out=items,chg=false;
+   for(const x of ch){const w=snap.get(swK(x)),h=have(x),gone=w=="del"||w=="fav",was=h=="del"||h=="fav",
+     same=y=>y.id==x.id&&String(y.kw).toLowerCase()==String(x.kw).toLowerCase();
+    if(gone&&!was){if(out.some(same)){out=out.filter(y=>!same(y));chg=true}}
+    else if(!gone&&was){if(!out.some(same)){out=[x,...out];chg=true}}}
+   return chg?out:items},"limpiar novedades [skip ci]");
+  if(!rr)throw 0;feed=rr.items;feedSha=rr.sha;
+  ch.forEach(x=>S.applied.set(swK(x),snap.get(swK(x))));S.fails=0;S.err=false;
+ }catch(e){S.err=true;S.fails++;if(S.fails<6)S.tm=setTimeout(()=>swFlush(S),7000)}
+ S.saving=false;swSt(S);
+ if(!S.err){if($("#sw").classList.contains("hide"))renderFeed();if(swPend(S).length)swSched()}}
+document.addEventListener("keydown",e=>{if(!SW||$("#sw").classList.contains("hide")||!$("#mod").classList.contains("hide"))return;
+ const k=e.key;if(k=="ArrowLeft")swBtn("del");else if(k=="ArrowRight")swBtn("fav");else if(k=="ArrowUp")swBtn("skip");
+ else if(k=="z"||k=="Z"||k=="Backspace")swUndo();else if(k=="Escape")swClose();else return;e.preventDefault()});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&SW&&swPend(SW).length)swFlush(SW)});
+addEventListener("beforeunload",e=>{if(SW&&swPend(SW).length){e.preventDefault();e.returnValue=""}});
 showLock();
 </script></body></html>
