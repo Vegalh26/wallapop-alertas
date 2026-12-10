@@ -123,18 +123,6 @@
     "fast": false
   },
   {
-    "id": "c6thcvng",
-    "status": "running",
-    "keywords": "Ashalanti",
-    "min_price": 0,
-    "max_price": 50,
-    "source": "ambos",
-    "lang_mode": "off",
-    "langs": [],
-    "exclude": [],
-    "fast": false
-  },
-  {
     "id": "u09ynlu6",
     "status": "running",
     "keywords": "Víctor nendoroid",
