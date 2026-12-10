@@ -229,5 +229,17 @@
     "langs": [],
     "exclude": [],
     "fast": true
+  },
+  {
+    "id": "n47a8y8p",
+    "status": "running",
+    "keywords": "Ace Layton",
+    "min_price": 0,
+    "max_price": 50,
+    "source": "ambos",
+    "lang_mode": "off",
+    "langs": [],
+    "exclude": [],
+    "fast": true
   }
 ]
