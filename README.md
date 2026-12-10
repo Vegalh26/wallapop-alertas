@@ -13,7 +13,7 @@ Le dices qué buscas (por ejemplo *"layton"*, entre 0 y 25 €) y el bot te avis
 - 📊 **Pestaña de estadísticas con gráficos**: precio medio y mediana del mercado *sin límite de precio* y dentro de tu rango, distribución, evolución y actividad.
 - ⭐ **Favoritos**, y **búsqueda y orden** dentro de las novedades.
 - 🃏 **Modo swipe** (tipo Tinder): ← quitar, → se queda en Novedades (ya no vuelve a salir), ↑ o ★ guardar en favoritos, con deshacer.
-- 📁 **Carpetas** para organizar los bots (se guardan en `data/folders.json`) y filtrar las novedades por carpeta.
+- 📁 **Carpetas** para organizar los bots (pestañas con filtro, se guardan en `data/folders.json`) y filtrar las novedades por carpeta. En móvil, «Crear bot» abre una pantalla propia.
 - 📱 Panel web (también se instala como app en el móvil) para crear, editar, pausar y borrar bots.
 - ✨ **Novedades**: un muro con foto, precio y plataforma de cada anuncio encontrado, con opción de quitar anuncios a mano.
 - 🗄 Cuando borras un bot, sus anuncios pasan a **Archivados** (no se pierden).
