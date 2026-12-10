@@ -192,5 +192,17 @@
     "langs": [],
     "exclude": [],
     "fast": false
+  },
+  {
+    "id": "3rngw5mx",
+    "status": "running",
+    "keywords": "Syaoran nendoroid",
+    "min_price": 0,
+    "max_price": 1000,
+    "source": "ambos",
+    "lang_mode": "off",
+    "langs": [],
+    "exclude": [],
+    "fast": false
   }
 ]
