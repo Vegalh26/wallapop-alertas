@@ -12,7 +12,8 @@ Le dices qué buscas (por ejemplo *"layton"*, entre 0 y 25 €) y el bot te avis
 - 🔥 **Chollos**: marca los anuncios nuevos con un precio muy por debajo de la mediana de los de tu rango de precio.
 - 📊 **Pestaña de estadísticas con gráficos**: precio medio y mediana del mercado *sin límite de precio* y dentro de tu rango, distribución, evolución y actividad.
 - ⭐ **Favoritos**, y **búsqueda y orden** dentro de las novedades.
-- 🃏 **Modo swipe** (tipo Tinder): repasa las novedades de una en una. ← quitar, → guardar en favoritos, ↑ dejar para luego, con deshacer. También con las flechas del teclado.
+- 🃏 **Modo swipe** (tipo Tinder): ← quitar, → se queda en Novedades (ya no vuelve a salir), ↑ o ★ guardar en favoritos, con deshacer.
+- 📁 **Carpetas** para organizar los bots (se guardan en `data/folders.json`) y filtrar las novedades por carpeta.
 - 📱 Panel web (también se instala como app en el móvil) para crear, editar, pausar y borrar bots.
 - ✨ **Novedades**: un muro con foto, precio y plataforma de cada anuncio encontrado, con opción de quitar anuncios a mano.
 - 🗄 Cuando borras un bot, sus anuncios pasan a **Archivados** (no se pierden).
