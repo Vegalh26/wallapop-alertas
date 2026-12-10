@@ -195,33 +195,62 @@ body.swo{overflow:hidden}
 @media(max-height:620px){.swa .big{width:56px;height:56px}.swa .sm{width:42px;height:42px}.swhint{display:none}.swpr{font-size:24px}}
 /* ===== carpetas de bots ===== */
 .fbar,.fi,.fe,.ftop{grid-column:1/-1}
-.fbar{padding-bottom:2px;margin-bottom:-2px}
-.fl.fbar button.fadd{background:transparent;border:1.5px dashed var(--bd);color:var(--ac)}
-.fi{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--soft);border:1px solid var(--bd);border-radius:14px;padding:8px 8px 8px 14px;font-size:14px}.fi button{min-height:38px;font-size:13.5px}
-.fe{color:var(--mut);font-size:14px;text-align:center;padding:10px}
+.flab{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:2px 2px 8px}
+.fchips{display:flex;flex-wrap:wrap;gap:8px}
+.fchips button{min-height:40px;padding:0 8px 0 14px;border-radius:99px;font-size:14.5px;font-weight:600;background:var(--card);color:var(--tx);border:1.5px solid var(--bd);box-shadow:none;display:inline-flex;align-items:center;gap:8px}
+.fchips button i{font-style:normal;font-size:12.5px;font-weight:700;min-width:24px;text-align:center;padding:2px 7px;border-radius:99px;background:var(--soft);color:var(--mut)}
+.fchips button.on{background:var(--ac);border-color:var(--ac);color:#fff}.fchips button.on i{background:rgba(255,255,255,.28);color:#fff}
+.fchips button.fadd{padding:0 14px;background:transparent;border:1.5px dashed var(--ac);color:var(--ac)}
+.fi{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:rgba(15,181,162,.1);border-radius:16px;padding:12px 12px 12px 16px}
+.fit b{display:block;font-size:16px}.fit small{color:var(--mut);font-size:13px}
+.fib{display:flex;gap:8px}.fib button{min-height:40px;font-size:14px;padding:0 14px}
+.fe{color:var(--mut);font-size:14px;text-align:center;padding:14px}
 .nb{display:none}
-#bfold{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--bd);border-radius:12px;background:var(--soft);color:var(--tx);font:inherit}
-.form .fx{display:none}
-@media(max-width:699px){
- .nb{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;font-size:16.5px;box-shadow:0 6px 16px rgba(15,181,162,.28)}
- #tabBots .form{display:none}
- #tabBots .form.open{display:flex;flex-direction:column;position:fixed;inset:0;z-index:15;margin:0;border:0;border-radius:0;box-shadow:none;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 16px}
- .form .fhd{position:sticky;top:0;z-index:2;background:var(--card);display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 0 10px;border-bottom:1px solid var(--bd);margin-bottom:6px}
- .form .fhd h2{margin:0;font-size:18px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
- .form .fx{display:grid;place-items:center;width:42px;min-height:42px;padding:0;flex:none;border-radius:50%}
- .form .fbtns{position:sticky;bottom:0;z-index:2;background:var(--card);padding:12px 0 calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--bd);margin-top:auto!important}
- body.fo{overflow:hidden}
-}
 button.chip{min-height:0;font-weight:500;cursor:pointer}button.fdc{color:var(--tx)}
+#bfold{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--bd);border-radius:12px;background:var(--soft);color:var(--tx);font:inherit}
 #fsh .box{max-width:380px}
 .fsb{width:100%;margin-bottom:8px;text-align:left}.fsb.on{border-color:var(--ac)}
 .fsn{display:flex;gap:8px;margin-top:6px}.fsn input{flex:1;min-width:0}.fsn button{white-space:nowrap}
-#fsb>button.r{width:100%;margin-top:10px}
-.fib{display:flex;gap:8px}
-.fe .full{margin-top:12px}
+#fsb>button.r,#fsb .full{width:100%;margin-top:10px}
 .fsl{max-height:46vh;overflow-y:auto;margin:6px 0 4px;overscroll-behavior:contain}
 .fsr{display:flex;align-items:center;gap:12px;padding:11px 4px;border-bottom:1px solid var(--bd);cursor:pointer;margin:0;text-transform:none;letter-spacing:0;font-size:15px;font-weight:500;color:var(--tx)}
 .fsr input{width:22px;min-height:22px;height:22px;flex:none;padding:0}.fsr small{display:block;color:var(--mut);font-size:12px;font-weight:400}
+/* hoja genérica (papelera) */
+@keyframes sup{from{transform:translateY(34px);opacity:.5}to{transform:none;opacity:1}}
+.shw{position:fixed;inset:0;z-index:16;display:flex;align-items:flex-end;justify-content:center;background:rgba(10,12,15,.5);animation:mf .15s}
+.shb{width:100%;max-width:560px;max-height:88dvh;display:flex;flex-direction:column;background:var(--card);color:var(--tx);border-radius:24px 24px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.25);animation:sup .22s ease}
+@media(min-width:700px){.shw{align-items:center}.shb{border-radius:20px;max-height:80vh}}
+.shh{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 6px}.shh h3{margin:0;font-size:19px}
+.shx{width:40px;min-height:40px;padding:0;border-radius:50%;flex:none}
+.shsub{margin:0;padding:0 18px 10px;color:var(--mut);font-size:13.5px}
+.shbar{display:flex;gap:8px;padding:2px 18px 10px}.shbar button{flex:1;min-height:44px;font-size:14.5px}
+.shl{overflow-y:auto;overscroll-behavior:contain;padding:0 18px calc(14px + env(safe-area-inset-bottom))}
+.trr{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--bd)}
+.trr a{display:flex;align-items:center;gap:12px;flex:1;min-width:0;color:var(--tx);text-decoration:none;font-size:inherit}
+.trr .tim{width:58px;height:58px;border-radius:12px;background:var(--soft);object-fit:cover;flex:none}
+.trr .tit{min-width:0}.trr b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;font-weight:600;line-height:1.25}.trr small{display:block;margin-top:3px;color:var(--mut);font-size:12.5px}
+.trr button{min-height:42px;font-size:13.5px;padding:0 12px;flex:none}
+.swr{display:flex;gap:8px;margin:-4px 0 12px}.swr button{flex:1;min-height:42px;font-size:14px}
+.swb:disabled{opacity:.55;box-shadow:none}
+/* formulario de bot */
+.form .fx,.form .grab,.fbk,.fmob{display:none}
+@media(max-width:699px){
+ .nb{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;font-size:17px;box-shadow:0 6px 16px rgba(15,181,162,.28)}
+ #tabBots .form{display:none}
+ body.fo .fbk{display:block;position:fixed;inset:0;z-index:14;background:rgba(10,12,15,.5);animation:mf .15s}
+ #tabBots .form.open{display:flex;flex-direction:column;position:fixed;z-index:15;left:0;right:0;margin:0;padding:0;border:0;border-radius:24px 24px 0 0;overflow:hidden;box-shadow:0 -10px 40px rgba(0,0,0,.25);top:calc(var(--vvt,0px) + var(--vvh,100dvh)*.06);height:calc(var(--vvh,100dvh)*.94);animation:sup .22s ease}
+ .form .grab{display:block;position:absolute;top:8px;left:50%;width:40px;height:4px;margin-left:-20px;border-radius:99px;background:var(--bd)}
+ .form .fhd{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:22px 18px 10px}
+ .form .fhd h2{margin:0;font-size:20px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .form .fx{display:grid;place-items:center;width:40px;min-height:40px;padding:0;flex:none;border-radius:50%}
+ .form .fbody{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 18px 16px}
+ .form .fbtns{flex:none;margin:0!important;padding:12px 18px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--bd);background:var(--card)}
+ .form .fbtns button[title="Recargar"],.form>.foot{display:none}
+ .form .fbtns #sv{flex:1}
+ .form .fmob{display:block}
+ body.fo{overflow:hidden}
+}
+@media(prefers-reduced-motion:reduce){.shb,#tabBots .form.open{animation:none!important}}
 </style></head><body><main>
 
 <section id="lock" class="lock hide"><div class="logo">🤖</div><h1>Wallapop Bots</h1><p class="sub">Alertas de Wallapop y Vinted</p>
@@ -237,12 +266,12 @@ button.chip{min-height:0;font-weight:500;cursor:pointer}button.fdc{color:var(--t
 <section id="app" class="hide">
 <aside class="side">
  <div class="top"><div class="logo">🤖</div><div class="tt"><h1>Wallapop Bots</h1><small>Wallapop + Vinted</small></div><button class="g ic" onclick="lock()">🔒 Salir</button></div>
- <div class="seg tabs"><button class="on" id="tb1" onclick="setTab('bots')"><i>🤖</i>Mis bots</button><button id="tb2" onclick="setTab('feed')"><i>✨</i>Novedades</button><button id="tb3" onclick="setTab('arch')"><i>🗄</i>Archivo</button><button id="tb4" onclick="setTab('fav')"><i>⭐</i>Favoritos</button><button id="tb5" onclick="setTab('stats')"><i>📊</i><span class="s">Stats</span><span class="l">Estadísticas</span></button></div>
+ <div class="seg tabs"><button class="on" id="tb1" onclick="setTab('bots')"><i>🤖</i>Mis bots</button><button id="tb2" onclick="setTab('feed')"><i>✨</i>Novedades</button><button id="tb3" onclick="setTab('arch')"><i>📦</i>Archivo</button><button id="tb4" onclick="setTab('fav')"><i>⭐</i>Favoritos</button><button id="tb5" onclick="setTab('stats')"><i>📊</i><span class="s">Stats</span><span class="l">Estadísticas</span></button></div>
  <div class="stats"><div class="stat"><b id="s1">0</b><span>Activos</span></div><div class="stat"><b id="s2">0</b><span>Pausados</span></div><div class="stat"><b id="s3">0</b><span>Total</span></div></div>
 </aside>
 <div class="content">
  <div id="tabBots">
-  <div class="card form"><div class="fhd"><h2 id="ft">Nuevo bot</h2><button class="g fx" aria-label="Cerrar" onclick="cancelEdit()">✕</button></div>
+  <div id="fbk" class="fbk" onclick="cancelEdit()"></div><div class="card form"><span class="grab"></span><div class="fhd"><h2 id="ft">Nuevo bot</h2><button class="g fx" aria-label="Cerrar" onclick="cancelEdit()">✕</button></div><div class="fbody">
    <div class="fgrid"><div class="kw"><label>Qué buscas</label><input id="kw" placeholder="mario party" enterkeyhint="done"></div>
     <div><label>Mín €</label><input id="mn" type="number" inputmode="numeric" value="0"></div><div><label>Máx €</label><input id="mx" type="number" inputmode="numeric" value="1000"></div></div>
    <div id="fdrow" class="hide"><label>Carpeta</label><select id="bfold"></select></div>
@@ -255,7 +284,7 @@ button.chip{min-height:0;font-weight:500;cursor:pointer}button.fdc{color:var(--t
    <p class="foot" style="text-align:left;margin:4px 0 0">Separadas por comas. Si el título o la descripción contiene alguna, el anuncio se ignora. Con <b>*</b> al final cubres variantes (<i>caja*</i> → caja, cajas).</p>
    <label class="chkrow"><input type="checkbox" id="fast"><span>⚡ Bot rápido (prioridad)</span></label>
   <p class="foot" style="text-align:left;margin:0">Se revisa cada pocos segundos en vez de cada 30. Úsalo con los bots que no quieres que se te escapen: demasiadas peticiones pueden hacer que Wallapop o Vinted te bloqueen, y el bot se frena solo si pasa.</p>
-  <div class="row fbtns" style="margin-top:16px"><button id="sv" onclick="add()">Crear bot</button><button id="cn" class="g hide" onclick="cancelEdit()">Cancelar</button><button class="g" style="flex:.45" onclick="load()" title="Recargar">↻</button></div>
+  <p class="foot fmob" style="text-align:left;margin:4px 0 0">Máx 1000 = sin límite. Los cambios se aplican en segundos.</p></div><div class="row fbtns" style="margin-top:16px"><button id="sv" onclick="add()">Crear bot</button><button id="cn" class="g hide" onclick="cancelEdit()">Cancelar</button><button class="g" style="flex:.45" onclick="load()" title="Recargar">↻</button></div>
    <p class="foot" style="text-align:left;margin:12px 0 0">Máx 1000 = sin límite. Los cambios se aplican en segundos.</p></div>
   <div id="list"></div>
  </div>
@@ -277,6 +306,12 @@ button.chip{min-height:0;font-weight:500;cursor:pointer}button.fdc{color:var(--t
 <p class="swhint">Desliza: ← quitar · → se queda · ↑ o ★ favorito<span class="kb"> · teclado: flechas, F y Z</span></p>
 <div class="sr" id="swlive" aria-live="polite"></div>
 </div>
+<div id="trs" class="shw hide" onclick="if(event.target===this)trClose()"><div class="shb" role="dialog" aria-modal="true" aria-labelledby="trt">
+<div class="shh"><h3 id="trt">🗑 Papelera</h3><button class="g shx" aria-label="Cerrar" onclick="trClose()">✕</button></div>
+<p class="shsub">Anuncios que quitaste con el swipe. Recupéralos uno a uno o todos a la vez.</p>
+<div class="shbar hide" id="trb"><button onclick="trAll()">↩ Recuperar todos</button><button class="r" onclick="trEmpty()">Vaciar</button></div>
+<div class="shl" id="trl"></div>
+</div></div>
 <div id="fsh" class="mod hide" role="dialog" aria-modal="true" aria-labelledby="fst"><div class="box"><h3 id="fst"></h3><div id="fsb"></div></div></div>
 <div id="mod" class="mod hide" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="box"><h3 id="mt"></h3><p id="mb"></p><div class="row"><button class="g" id="mno">Cancelar</button><button class="d" id="mok">Borrar</button></div></div></div>
 <script>
@@ -334,7 +369,7 @@ async function load(){cancelEdit();msg("Cargando…");
  const r=await fetch(api(),{headers:hd(),cache:"no-store"});
  if(r.status==404){cfg=[];sha=null}else if(!r.ok){msg("Error "+r.status+" al leer el repo",1);return}
  else{const j=await r.json();sha=j.sha;cfg=JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g,"")))))}
- cfgOk=true;render();msg("");loadFolders();if(tab!="bots")loadFeed(true)}
+ cfgOk=true;render();msg("");loadFolders();loadTrash();if(tab!="bots")loadFeed(true)}
 async function push(t){const b={message:t,content:btoa(unescape(encodeURIComponent(JSON.stringify(cfg,null,2))))};if(sha)b.sha=sha;
  const r=await fetch(api(),{method:"PUT",headers:hd(),body:JSON.stringify(b)});
  if(!r.ok){msg("No se pudo guardar ("+r.status+"). Recargando…",1);await load();return}
@@ -470,7 +505,7 @@ function nCols(){const v=parseInt(getComputedStyle($("#grid")).getPropertyValue(
 function cols(arr){const n=lastCols=nCols(),c=Array.from({length:n},()=>[]);arr.forEach((h,i)=>c[i%n].push(h));
  return c.map(a=>`<div class="col">${a.join("")}</div>`).join("")}
 addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{if(lastCols&&nCols()!=lastCols)renderFeed()},200)});
-function renderFeed(){if(tab=="stats"){renderStats();return}const A=tab=="arch",byKw=new Map(cfg.map(b=>[b.keywords.toLowerCase(),b])),kk=x=>String(x.kw).toLowerCase(),
+function renderFeed(){const _sl=$("#fl")?$("#fl").scrollLeft:0;if(tab=="stats"){renderStats();return}const A=tab=="arch",byKw=new Map(cfg.map(b=>[b.keywords.toLowerCase(),b])),kk=x=>String(x.kw).toLowerCase(),
   isA=x=>cfgOk&&!byKw.has(kk(x)),arch=feed.filter(isA),live=feed.filter(x=>!isA(x));
  const F=tab=="fav",favSet=new Set(favs.map(f=>f.u)),pool=F?favs:A?arch:live,kws=[...new Set(pool.map(kk))],nm={};pool.forEach(x=>{nm[kk(x)]=nm[kk(x)]||x.kw});
  if(fKw&&!kws.includes(fKw))fKw="";
@@ -495,9 +530,9 @@ function renderFeed(){if(tab=="stats"){renderStats();return}const A=tab=="arch",
   if(A||F||!b||!x.f||x.f==fKey(b))cur.push(x);
   else{const k=kk(x)+"\u0001"+x.f;if(!old.has(k))old.set(k,{kw:x.kw,f:x.f,it:[]});old.get(k).it.push(x)}}
  cur.sort(cmpSo);old.forEach(g=>g.it.sort(cmpSo));
- const em=pool.length?["🔍","Sin resultados","Prueba con otra búsqueda o quita algún filtro."]:F?["⭐","Aún no tienes favoritos","Toca la ☆ de un anuncio para guardarlo aquí."]:A?["🗄","Nada archivado","Aquí van los anuncios de los bots que borres."]:["✨","Aún no hay novedades","Cuando el bot encuentre anuncios aparecerán aquí."];
+ const em=pool.length?["🔍","Sin resultados","Prueba con otra búsqueda o quita algún filtro."]:F?["⭐","Aún no tienes favoritos","Toca la ☆ de un anuncio para guardarlo aquí."]:A?["📦","Nada archivado","Aquí van los anuncios de los bots que borres."]:["✨","Aún no hay novedades","Cuando el bot encuentre anuncios aparecerán aquí."];
  $("#grid").innerHTML=cur.length?cols(cur.map(pin)):old.size?"":'<div class="card empty"><div class="big">'+em[0]+'</div><b>'+em[1]+'</b><br>'+em[2]+'</div>';
- $("#old").innerHTML=[...old.values()].map(g=>`<div class="oh">🕘 <b>${esc(g.kw)}</b> · bot anterior<small>${esc(fLabel(g.f))}</small></div><div class="grid">${cols(g.it.map(pin))}</div>`).join("");swOffer(L,sd,favSet,F)}
+ $("#old").innerHTML=[...old.values()].map(g=>`<div class="oh">🕘 <b>${esc(g.kw)}</b> · bot anterior<small>${esc(fLabel(g.f))}</small></div><div class="grid">${cols(g.it.map(pin))}</div>`).join("");swOffer(L,sd,favSet,F);$("#fl").scrollLeft=_sl}
 async function saveFeed(items){const b={message:"limpiar novedades [skip ci]",content:btoa(unescape(encodeURIComponent(JSON.stringify({items}))))};if(feedSha)b.sha=feedSha;
  const r=await fetch(apiF(),{method:"PUT",headers:hd(),body:JSON.stringify(b)});
  if(!r.ok){msg("No se pudo guardar ("+r.status+"). Recargando…",1);await loadFeed(true);return false}
@@ -533,11 +568,33 @@ function add(){const k=$("#kw").value.trim();if(!k){$("#kw").focus();return}
  const fid=$("#bfold").value;if(ed!==null){const b=cfg[ed];if(b.keywords.toLowerCase()!==k.toLowerCase())b.id=nid();Object.assign(b,d);cancelEdit();push("editar bot");fdAssign(b.id,fid);return}
  const nbid=nid();cfg.push({id:nbid,status:"running",...d});cancelEdit();push("nuevo bot");fdAssign(nbid,fid)}
 function edit(i){const b=cfg[i];ed=i;fdFill(FOLD.map[b.id]||"");fmOpen();$("#kw").value=b.keywords;$("#mn").value=b.min_price;$("#mx").value=b.max_price;setSrc(b.source||"ambos");setLM(b.lang_mode||"off");LS=[...(b.langs||[])];drawL();$("#ex").value=(b.exclude||[]).join(", ");$("#fast").checked=!!b.fast;
- $("#ft").textContent="Editando: "+b.keywords;$("#sv").textContent="Guardar cambios";$("#cn").classList.remove("hide");scrollTo({top:0,behavior:"smooth"});$("#kw").focus()}
+ $("#ft").textContent="Editando: "+b.keywords;$("#sv").textContent="Guardar cambios";$("#cn").classList.remove("hide");if(!matchMedia("(max-width:699px)").matches){scrollTo({top:0,behavior:"smooth"});$("#kw").focus()}}
 function cancelEdit(){ed=null;$("#kw").value="";$("#mn").value=0;$("#mx").value=1000;setSrc("ambos");LS=[];setLM("off");$("#ex").value="";$("#fast").checked=false;$("#ft").textContent="Nuevo bot";$("#sv").textContent="Crear bot";$("#cn").classList.add("hide");fmClose()}
 function tog(i){if(ed!==null)cancelEdit();cfg[i].status=cfg[i].status=="paused"?"running":"paused";push("pausar/reanudar")}
 async function del(i){if(ed!==null)cancelEdit();const b=cfg[i];if(!b)return;if(await ask("¿Borrar este bot?","Se eliminará «"+b.keywords+"» y dejarás de recibir sus avisos. Sus anuncios pasarán a Novedades › Archivados.","Borrar")){const j=cfg.indexOf(b);if(j<0)return;cfg.splice(j,1);push("borrar bot")}}
 document.addEventListener("keydown",e=>{if(e.key=="Enter"){if(!$("#lock").classList.contains("hide"))enter();else if(document.activeElement&&["kw","mn","mx","ex"].includes(document.activeElement.id))add()}});
+/* ================= Papelera del swipe (data/trash.json; el bot de Python no la toca) ================= */
+let TR=[];
+async function loadTrash(){try{const r=await fetch(apiD("trash"),{headers:hd(),cache:"no-store"});
+ if(r.status==404)TR=[];else if(r.ok)TR=(rd(await r.json())||{}).items||[];else return}catch(e){return}
+ if(tab=="feed"||tab=="arch")renderFeed()}
+function trOpen(){trDraw();$("#trs").classList.remove("hide");document.body.classList.add("swo")}
+function trClose(){$("#trs").classList.add("hide");document.body.classList.remove("swo")}
+function trDraw(){const l=$("#trl"),b=$("#trb");b.classList.toggle("hide",!TR.length);
+ l.innerHTML=TR.length?TR.map((x,i)=>{const im=safe(x.im);
+  return`<div class="trr"><a href="${esc(safe(x.u)||"#")}" target="_blank" rel="noopener">${im?`<img class="tim" loading="lazy" alt="" referrerpolicy="no-referrer" src="${esc(im)}" onerror="this.style.visibility='hidden'">`:`<span class="tim"></span>`}<span class="tit"><b>${esc(x.n)}</b><small>${eur(x.pr)} · ${x.p=="Vinted"?"Vinted":"Wallapop"} · quitado ${ago(x.td||x.t)}</small></span></a><button class="g" onclick="trBack(${i})">↩ Recuperar</button></div>`}).join("")
+  :`<div class="fe" style="padding:28px 0"><div style="font-size:42px">🗑</div>La papelera está vacía.<br>Aquí aparecen los anuncios que quitas con el swipe.</div>`}
+async function trRestore(list){if(!list.length)return;const keys=new Set(list.map(swK));msg("Recuperando…");
+ try{const rr=await swEdit("results",items=>{const have=new Set(items.map(swK)),add=list.filter(x=>!have.has(swK(x))).map(x=>{const z={...x};delete z.td;delete z.rv;return z});return add.length?[...add,...items]:items},"recuperar novedades [skip ci]");if(!rr)throw 0;
+  feed=rr.items;feedSha=rr.sha;
+  const rt=await swEdit("trash",items=>{const out=items.filter(y=>!keys.has(swK(y)));return out.length==items.length?items:out},"papelera [skip ci]");if(!rt)throw 0;
+  TR=rt.items;renderFeed();trDraw();msg(list.length==1?"Recuperado ✓":list.length+" recuperados ✓")}
+ catch(e){msg("No se pudo recuperar. Inténtalo de nuevo",1)}}
+const trBack=i=>TR[i]&&trRestore([TR[i]]);
+async function trAll(){if(!TR.length)return;if(await ask("¿Recuperar los "+TR.length+"?","Volverán a Novedades.","Recuperar todos"))trRestore(TR.slice())}
+async function trEmpty(){if(!TR.length)return;if(!await ask("¿Vaciar la papelera?","Se borrarán para siempre los "+TR.length+" anuncios. Esto no se puede deshacer.","Vaciar"))return;
+ msg("Vaciando…");try{const rt=await swEdit("trash",items=>items.length?[]:items,"papelera [skip ci]");if(!rt)throw 0;TR=rt.items;renderFeed();trDraw();msg("Papelera vacía ✓")}catch(e){msg("No se pudo vaciar",1)}}
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!$("#trs").classList.contains("hide")&&$("#mod").classList.contains("hide")){e.preventDefault();trClose()}});
 /* ================= Modo swipe (tipo Tinder): ← quitar · → se queda en Novedades · ★ / ↑ favorito =================
    Las decisiones se acumulan y se suben al repo por lotes (data/favorites.json y data/results.json). */
 let SW=null,swQ=Promise.resolve();
@@ -546,10 +603,12 @@ const swK=x=>String(x.kw).toLowerCase()+"\u0001"+x.id,swRM=()=>matchMedia("(pref
  swPend=S=>S.items.filter(x=>(S.intent.get(swK(x))||null)!==(S.applied.get(swK(x))||null));
 /* botón de entrada, se pinta desde renderFeed() con la lista ya filtrada */
 function swOffer(L,sd,favSet,F){const el=$("#swb");if(!el)return;
- const rev=(F?[]:L.filter(x=>!sd(x)&&!x.rv&&!favSet.has(x.u))).sort(cmpSo);window.swPool_=rev;
- el.innerHTML=rev.length?`<button class="swb" onclick="swOpen()"><span class="swi">🃏</span><span class="swbt"><b>Modo swipe</b><small>Desliza para quitar o guardar</small></span><span class="swn">${rev.length}</span></button>`:""}
-function swOpen(){const pool=(window.swPool_||[]).slice();if(!pool.length)return;
- SW={items:pool,deck:pool.slice(),i:0,intent:new Map(),applied:new Map(),hist:[],map:new Map(),tm:0,saving:false,err:false,fails:0,wig:false};
+ const all=(F?[]:L.filter(x=>!sd(x)&&!favSet.has(x.u))).sort(cmpSo),rev=all.filter(x=>!x.rv);window.swPool_=rev;window.swAll_=all;
+ const n=all.length,r=rev.length,nt=TR.length;
+ el.innerHTML=F?"":`<button class="swb"${n?"":" disabled"} onclick="swOpen(${r?"":"true"})"><span class="swi">🃏</span><span class="swbt"><b>${r?"Modo swipe":"Repasar novedades"}</b><small>${r?"Desliza para quitar o dejar":n?"Todo revisado · vuelve a verlas cuando quieras":"Aún no hay anuncios que repasar"}</small></span><span class="swn">${r||n}</span></button>
+<div class="swr">${r&&n>r?`<button class="g" onclick="swOpen(true)">↻ Ver todas (${n})</button>`:""}<button class="g" onclick="trOpen()">🗑 Papelera${nt?" ("+nt+")":""}</button></div>`}
+function swOpen(all){const pool=((all===true?window.swAll_:window.swPool_)||[]).slice();if(!pool.length)return;
+ SW={items:pool,rv0:new Set(pool.filter(x=>x.rv).map(swK)),deck:pool.slice(),i:0,intent:new Map(),applied:new Map(),hist:[],map:new Map(),tm:0,saving:false,err:false,fails:0,wig:false};
  let first=false;try{first=!localStorage.getItem("wbsw");localStorage.setItem("wbsw","1")}catch(e){}
  SW.wig=first&&!swRM();
  $("#swdeck").innerHTML="";$("#swst").style.setProperty("--k",0);
@@ -559,6 +618,7 @@ function swHide(){const o=$("#sw");if(o)o.classList.add("hide");document.body.cl
 function swClose(){const S=SW;if(!S)return;swHide();clearTimeout(S.tm);S.map.forEach(e=>e.remove());S.map.clear();
  /* vista optimista: lo quitado o guardado desaparece ya, sin esperar al repo */
  const gone=new Set(),rv=new Set();S.items.forEach(x=>{const v=S.intent.get(swK(x));if(v=="del")gone.add(swK(x));else if(v)rv.add(swK(x))});
+ if(gone.size){const td=Math.floor(Date.now()/1000);TR=[...S.items.filter(x=>gone.has(swK(x))).map(x=>({...x,td})),...TR.filter(t=>!gone.has(swK(t)))]}
  if(gone.size||rv.size){feed=feed.filter(y=>!gone.has(swK(y))).map(y=>rv.has(swK(y))?{...y,rv:1}:y);
   S.items.forEach(x=>{if(S.intent.get(swK(x))=="fav"&&!favs.some(f=>f.u==x.u))favs=[{...x,fav:Math.floor(Date.now()/1000)},...favs]})}
  renderFeed();
@@ -629,7 +689,7 @@ function swUi(){const S=SW,n=S.deck.length,end=S.i>=n,c=swCnt(S),x=S.deck[S.i];
 function swEnd(){const S=SW,c=swCnt(S);
  $("#swend").innerHTML=`<div class="big">🎉</div><h2>Todo revisado</h2><p>Resumen de esta sesión</p>
 <div class="swsum"><div><b>${c.del}</b><span>quitados</span></div><div><b>${c.keep}</b><span>se quedan</span></div><div><b>${c.fav}</b><span>favoritos</span></div></div>
-${c.fav?`<button onclick="swClose();setTab('fav')">⭐ Ver favoritos</button>`:""}<button class="g" onclick="swClose()">Volver a novedades</button>`}
+${c.fav?`<button onclick="swClose();setTab('fav')">⭐ Ver favoritos</button>`:""}${c.del?`<button class="g" onclick="swClose();trOpen()">🗑 Ver papelera (${c.del})</button>`:""}<button class="g" onclick="swClose()">Volver a novedades</button>`}
 function swSt(S){if(S!==SW)return;const e=$("#swsv"),n=swPend(S).length;e.className="swsv"+(S.err?" er":"");
  e.textContent=S.err?"⚠ No se pudo guardar. Reintentando…":S.saving?"Guardando…":n?"Cambios pendientes…":S.applied.size?"Todo guardado ✓":""}
 function swSched(){const S=SW;clearTimeout(S.tm);if(swPend(S).length>=6)swFlush(S);else S.tm=setTimeout(()=>swFlush(S),2200);swSt(S)}
@@ -657,11 +717,18 @@ async function swRun(S){const ch=swPend(S);
    if(out.length>500){out=out.slice(0,500);chg=true}
    return chg?out:items},"favoritos [skip ci]");
   if(!rf)throw 0;favs=rf.items;favSha=rf.sha;
+  const rt=await swEdit("trash",items=>{let out=items,chg=false;const now=Math.floor(Date.now()/1000);
+   for(const x of ch){const w=snap.get(swK(x)),h=have(x),i=out.findIndex(y=>swK(y)==swK(x));
+    if(w=="del"&&i<0){const z={...x};delete z.rv;z.td=now;out=[z,...out];chg=true}
+    else if(w!="del"&&h=="del"&&i>=0){out=out.filter((_,j)=>j!=i);chg=true}}
+   const cut=out.filter(y=>(y.td||now)>=now-14*86400).slice(0,200);if(cut.length!=out.length){out=cut;chg=true}
+   return chg?out:items},"papelera [skip ci]");
+  if(!rt)throw 0;TR=rt.items;
   const rr=await swEdit("results",items=>{let out=items,chg=false;
    for(const x of ch){const w=snap.get(swK(x)),h=have(x),same=y=>y.id==x.id&&String(y.kw).toLowerCase()==String(x.kw).toLowerCase(),i=out.findIndex(same);
     if(w=="del"){if(i>=0){out=out.filter((_,j)=>j!=i);chg=true}}
     else if(i<0){if(h=="del"){out=[w?{...x,rv:1}:x,...out];chg=true}}
-    else if(!!out[i].rv!==!!w){const z={...out[i]};if(w)z.rv=1;else delete z.rv;out=out.map((o,j)=>j==i?z:o);chg=true}}
+    else{const wr=w?1:(S.rv0.has(swK(x))?1:0);if(!!out[i].rv!==!!wr){const z={...out[i]};if(wr)z.rv=1;else delete z.rv;out=out.map((o,j)=>j==i?z:o);chg=true}}}
    return chg?out:items},"novedades revisadas [skip ci]");
   if(!rr)throw 0;feed=rr.items;feedSha=rr.sha;
   ch.forEach(x=>S.applied.set(swK(x),snap.get(swK(x))));S.fails=0;S.err=false;
@@ -687,18 +754,21 @@ function fdGroup(arr){const fs=FOLD.folders;if(fdSel&&fdSel!="-"&&!fs.some(f=>f.
  const of=b=>fs.some(x=>x.id==FOLD.map[b.id])?FOLD.map[b.id]:"-",cnt={"-":0};fs.forEach(f=>cnt[f.id]=0);cfg.forEach(b=>cnt[of(b)]++);
  const top=`<div class="ftop"><button class="nb" onclick="openBotForm()">＋ Crear bot</button></div>`;
  if(!cfg.length)return top+`<div class="card empty"><div class="big">🔍</div><b>Aún no tienes bots</b><br>Crea el primero y te avisaré por Telegram.</div>`;
- const chip=(id,l,n)=>`<button class="${fdSel==id?"on":""}" onclick="fdSel='${id}';render()">${l} (${n})</button>`,
-  bar=`<div class="fl fbar">`+chip("","Todos",cfg.length)+fs.map(f=>chip(f.id,"📁 "+esc(f.name),cnt[f.id])).join("")+(fs.length&&cnt["-"]?chip("-","Sin carpeta",cnt["-"]):"")+`<button class="fadd" onclick="newFolder()">＋ Carpeta</button></div>`,
+ const chip=(id,l,n)=>`<button class="${fdSel==id?"on":""}" onclick="fdSel='${id}';render()">${l}<i>${n}</i></button>`,
+  bar=`<div class="fbar"><div class="flab">Carpetas</div><div class="fchips">`+chip("","Todos",cfg.length)+fs.map(f=>chip(f.id,"📁 "+esc(f.name),cnt[f.id])).join("")+(fs.length&&cnt["-"]?chip("-","Sin carpeta",cnt["-"]):"")+`<button class="fadd" onclick="newFolder()">＋ Nueva carpeta</button></div></div>`,
   sf=fs.find(f=>f.id==fdSel);let info="";
- if(sf){const a=cfg.filter(b=>of(b)==sf.id&&b.status!="paused").length;info=`<div class="fi"><span><b>📁 ${esc(sf.name)}</b> · ${cnt[sf.id]} bot${cnt[sf.id]==1?"":"s"}, ${a} activo${a==1?"":"s"}</span><span class="fib"><button class="g" onclick="pickBots('${sf.id}')">＋ Añadir bots</button><button class="g" onclick="folderMenu('${sf.id}')">✏️</button></span></div>`}
+ if(sf){const a=cfg.filter(b=>of(b)==sf.id&&b.status!="paused").length;
+  info=`<div class="fi"><div class="fit"><b>📁 ${esc(sf.name)}</b><small>${cnt[sf.id]} bot${cnt[sf.id]==1?"":"s"} · ${a} activo${a==1?"":"s"}</small></div><div class="fib"><button onclick="pickBots('${sf.id}')">＋ Añadir bots</button><button class="g" onclick="folderMenu('${sf.id}')">Editar</button></div></div>`}
  const show=cfg.map((b,i)=>(!fdSel||of(b)==fdSel)?arr[i]:"").join("");
- return top+bar+info+(show||`<div class="fe">${sf?`Esta carpeta está vacía.<br><button class="full" onclick="pickBots('${sf.id}')">＋ Añadir bots</button>`:"No hay bots aquí."}</div>`)}
+ return top+bar+info+(show||`<div class="fe">${sf?`Esta carpeta está vacía.`:"No hay bots aquí."}</div>`)}
 /* formulario de bot: en móvil se abre como pantalla propia (modal) */
-function fmOpen(){const f=$("#tabBots .form");if(f)f.classList.add("open");document.body.classList.add("fo")}
+function fmFit(){const v=window.visualViewport,r=document.documentElement.style;r.setProperty("--vvh",(v?v.height:innerHeight)+"px");r.setProperty("--vvt",(v?v.offsetTop:0)+"px")}
+if(window.visualViewport){visualViewport.addEventListener("resize",fmFit);visualViewport.addEventListener("scroll",fmFit)}
+function fmOpen(){fmFit();const f=$("#tabBots .form");if(f)f.classList.add("open");document.body.classList.add("fo")}
 function fmClose(){const f=$("#tabBots .form");if(f)f.classList.remove("open");document.body.classList.remove("fo")}
 function fdFill(v){const s=$("#bfold"),r=$("#fdrow");if(!s)return;r.classList.toggle("hide",!FOLD.folders.length);
  s.innerHTML='<option value="">Sin carpeta</option>'+FOLD.folders.map(f=>`<option value="${f.id}">${esc(f.name)}</option>`).join("");s.value=v||""}
-function openBotForm(){cancelEdit();fdFill(fdSel&&fdSel!="-"?fdSel:"");fmOpen();setTimeout(()=>{const k=$("#kw");if(k)k.focus()},60)}
+function openBotForm(){cancelEdit();fdFill(fdSel&&fdSel!="-"?fdSel:"");fmOpen();if(!matchMedia("(max-width:699px)").matches)setTimeout(()=>{const k=$("#kw");if(k)k.focus()},60)}
 function fdAssign(id,fid){if((FOLD.map[id]||"")!==fid)setFolder(id,fid)}
 async function loadFolders(){try{const r=await fetch(apiD("folders"),{headers:hd(),cache:"no-store"});
  if(r.status==404)FOLD={folders:[],map:{}};else if(r.ok){const d=rd(await r.json())||{};FOLD={folders:d.folders||[],map:d.map||{}}}else return}catch(e){return}
