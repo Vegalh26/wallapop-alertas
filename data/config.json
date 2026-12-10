@@ -180,5 +180,17 @@
     "langs": [],
     "exclude": [],
     "fast": false
+  },
+  {
+    "id": "6l876io0",
+    "status": "running",
+    "keywords": "Sakura nendoroid",
+    "min_price": 0,
+    "max_price": 1000,
+    "source": "ambos",
+    "lang_mode": "off",
+    "langs": [],
+    "exclude": [],
+    "fast": false
   }
 ]
