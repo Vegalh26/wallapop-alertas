@@ -168,9 +168,9 @@ body.swo{overflow:hidden}
 .swnm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:17px;font-weight:600;line-height:1.25;margin-top:6px;word-break:break-word}
 .swinfo small{display:block;margin-top:8px;font-size:12.5px;opacity:.85}
 .sts{position:absolute;top:58px;padding:2px 14px;border:4px solid;border-radius:12px;font-size:26px;font-weight:900;letter-spacing:.05em;background:rgba(255,255,255,.93);opacity:0;pointer-events:none;z-index:2;white-space:nowrap}
-.stg{left:18px;color:#b45309;border-color:#d97706;transform:rotate(-14deg)}
+.stg{left:18px;color:#0b7a6e;border-color:var(--ac);transform:rotate(-14deg)}
 .stq{right:18px;color:#d12f35;border-color:var(--rd);transform:rotate(14deg)}
-.stl{left:50%;top:44%;color:#475467;border-color:#667085;font-size:22px;transform:translateX(-50%)}
+.stl{left:50%;top:44%;color:#b45309;border-color:#d97706;font-size:24px;transform:translateX(-50%)}
 .swend{position:absolute;left:14px;right:14px;top:6px;bottom:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px;z-index:5;overflow:auto}
 .swend .big{font-size:56px;line-height:1}.swend h2{font-size:22px;margin:8px 0 0}.swend p{margin:0;color:var(--mut);font-size:14px}
 .swsum{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;margin:16px 0 8px}
@@ -181,7 +181,7 @@ body.swo{overflow:hidden}
 .swa .c.s{padding-top:10px}
 .swa button{position:relative;min-height:0;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1.5px solid var(--bd);box-shadow:var(--sh);line-height:1;transition:transform .12s,opacity .2s}
 .swa .big{width:68px;height:68px}.swa .sm{width:48px;height:48px}
-.swa .no{color:var(--rd);border-color:var(--rd)}.swa .ok{color:#d97706;border-color:#f59e0b}.swa .lt{color:var(--mut)}
+.swa .no{color:var(--rd);border-color:var(--rd)}.swa .ok{color:var(--ac);border-color:var(--ac)}.swa .lt{color:var(--mut)}.swa .fv{color:#d97706;border-color:#f59e0b}
 .swa button:disabled{opacity:.35;box-shadow:none}
 .swa .n{position:absolute;top:-5px;right:-5px;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:var(--tx);color:var(--bg);font-size:12px;font-weight:700;display:grid;place-items:center}
 .swa .lb{font-size:12px;color:var(--mut)}
@@ -193,6 +193,19 @@ body.swo{overflow:hidden}
 .swc.wig{animation:swg 1s .6s ease-in-out}
 @media(prefers-reduced-motion:reduce){.swc,.swc[data-p="out"],.swp i{transition:none!important}.swc.wig{animation:none}}
 @media(max-height:620px){.swa .big{width:56px;height:56px}.swa .sm{width:42px;height:42px}.swhint{display:none}.swpr{font-size:24px}}
+/* ===== carpetas de bots ===== */
+.fbar,.fh,.fe{grid-column:1/-1}
+.fbar{display:flex;justify-content:flex-end}.fbar button{min-height:40px;font-size:14px}
+.fh{display:flex;gap:8px;align-items:stretch;margin-top:6px}
+.fht{flex:1;min-width:0;display:flex;align-items:center;gap:8px;text-align:left;font-size:15px}.fht b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fht small{margin-left:auto;color:var(--mut);font-weight:500;font-size:12.5px;white-space:nowrap}
+.fht.static{min-height:0;padding:0 2px;background:none;border:0;color:var(--mut);font-weight:700;font-size:14px}
+.fhm{width:48px;padding:0;font-size:20px;flex:none}
+.fe{color:var(--mut);font-size:14px;text-align:center;padding:6px}
+button.chip{min-height:0;font-weight:500;cursor:pointer}button.fdc{color:var(--tx)}
+#fsh .box{max-width:380px}
+.fsb{width:100%;margin-bottom:8px;text-align:left}.fsb.on{border-color:var(--ac)}
+.fsn{display:flex;gap:8px;margin-top:6px}.fsn input{flex:1;min-width:0}.fsn button{white-space:nowrap}
+#fsb>button.r{width:100%;margin-top:10px}
 </style></head><body><main>
 
 <section id="lock" class="lock hide"><div class="logo">🤖</div><h1>Wallapop Bots</h1><p class="sub">Alertas de Wallapop y Vinted</p>
@@ -241,12 +254,13 @@ body.swo{overflow:hidden}
 <div class="swa">
  <div class="c s"><button class="sm lt" id="swun" aria-label="Deshacer" onclick="swUndo()"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button><span class="lb">Deshacer</span></div>
  <div class="c"><button class="big no" id="swno" aria-label="Quitar este anuncio" onclick="swBtn('del')"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span class="n hide" id="swbn"></span></button><span class="lb">Quitar</span></div>
- <div class="c s"><button class="sm lt" id="swlt" aria-label="Dejar para luego" onclick="swBtn('skip')"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg><span class="n hide" id="swln"></span></button><span class="lb">Luego</span></div>
- <div class="c"><button class="big ok" id="swok" aria-label="Guardar en favoritos" onclick="swBtn('fav')"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><span class="n hide" id="swfn"></span></button><span class="lb">Guardar</span></div>
+ <div class="c s"><button class="sm fv" id="swfv" aria-label="Guardar en favoritos" onclick="swBtn('fav')"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><span class="n hide" id="swfn"></span></button><span class="lb">Favorito</span></div>
+ <div class="c"><button class="big ok" id="swok" aria-label="Dejar en novedades" onclick="swBtn('keep')"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="n hide" id="swkn"></span></button><span class="lb">Se queda</span></div>
 </div>
-<p class="swhint">Desliza la tarjeta: ← quitar · → guardar · ↑ luego<span class="kb"> · teclado: flechas y Z para deshacer</span></p>
+<p class="swhint">Desliza: ← quitar · → se queda · ↑ o ★ favorito<span class="kb"> · teclado: flechas, F y Z</span></p>
 <div class="sr" id="swlive" aria-live="polite"></div>
 </div>
+<div id="fsh" class="mod hide" role="dialog" aria-modal="true" aria-labelledby="fst"><div class="box"><h3 id="fst"></h3><div id="fsb"></div></div></div>
 <div id="mod" class="mod hide" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="box"><h3 id="mt"></h3><p id="mb"></p><div class="row"><button class="g" id="mno">Cancelar</button><button class="d" id="mok">Borrar</button></div></div></div>
 <script>
 const $=s=>document.querySelector(s),enc=new TextEncoder(),dec=new TextDecoder();
@@ -303,16 +317,16 @@ async function load(){cancelEdit();msg("Cargando…");
  const r=await fetch(api(),{headers:hd(),cache:"no-store"});
  if(r.status==404){cfg=[];sha=null}else if(!r.ok){msg("Error "+r.status+" al leer el repo",1);return}
  else{const j=await r.json();sha=j.sha;cfg=JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g,"")))))}
- cfgOk=true;render();msg("");if(tab!="bots")loadFeed(true)}
+ cfgOk=true;render();msg("");loadFolders();if(tab!="bots")loadFeed(true)}
 async function push(t){const b={message:t,content:btoa(unescape(encodeURIComponent(JSON.stringify(cfg,null,2))))};if(sha)b.sha=sha;
  const r=await fetch(api(),{method:"PUT",headers:hd(),body:JSON.stringify(b)});
  if(!r.ok){msg("No se pudo guardar ("+r.status+"). Recargando…",1);await load();return}
  sha=(await r.json()).content.sha;render();msg("Guardado ✓")}
 function render(){const a=cfg.filter(b=>b.status!="paused").length;$("#s1").textContent=a;$("#s2").textContent=cfg.length-a;$("#s3").textContent=cfg.length;
- $("#list").innerHTML=cfg.length?cfg.map((b,i)=>{const s=b.source||"ambos",p=b.status=="paused";
+ $("#list").innerHTML=cfg.length?fdGroup(cfg.map((b,i)=>{const s=b.source||"ambos",p=b.status=="paused";
  return`<div class="card"><div class="bhead"><b>${esc(b.keywords)}</b><span class="pill ${p?"off":"on"}">${p?"⏸ Pausado":"● Activo"}</span></div>
- <div class="chips"><span class="chip">💰 ${b.min_price}€ – ${b.max_price>=1000?"sin límite":b.max_price+"€"}</span>${s!="vinted"?'<span class="chip cw">🟢 Wallapop</span>':""}${s!="wallapop"?'<span class="chip cv">🟣 Vinted</span>':""}${b.lang_mode&&b.lang_mode!="off"&&(b.langs||[]).length?`<span class="chip">🌐 ${b.lang_mode=="solo"?"Solo":"Sin"} ${b.langs.map(c=>(LANGS.find(l=>l[0]==c)||["",c])[1].replace(/^\S+\s/,"")).join(", ")}</span>`:""}${(b.exclude||[]).length?`<span class="chip">🚫 ${esc(b.exclude.slice(0,3).join(", "))}${b.exclude.length>3?" +"+(b.exclude.length-3):""}</span>`:""}${b.fast?'<span class="chip cf">⚡ Rápido</span>':""}</div>
- <div class="act"><button class="g" onclick="edit(${i})">✏️ Editar</button><button class="g" onclick="tog(${i})">${p?"▶️ Reanudar":"⏸ Pausar"}</button><button class="r" onclick="del(${i})">🗑 Borrar</button></div></div>`}).join("")
+ <div class="chips"><span class="chip">💰 ${b.min_price}€ – ${b.max_price>=1000?"sin límite":b.max_price+"€"}</span>${s!="vinted"?'<span class="chip cw">🟢 Wallapop</span>':""}${s!="wallapop"?'<span class="chip cv">🟣 Vinted</span>':""}${b.lang_mode&&b.lang_mode!="off"&&(b.langs||[]).length?`<span class="chip">🌐 ${b.lang_mode=="solo"?"Solo":"Sin"} ${b.langs.map(c=>(LANGS.find(l=>l[0]==c)||["",c])[1].replace(/^\S+\s/,"")).join(", ")}</span>`:""}${(b.exclude||[]).length?`<span class="chip">🚫 ${esc(b.exclude.slice(0,3).join(", "))}${b.exclude.length>3?" +"+(b.exclude.length-3):""}</span>`:""}${b.fast?'<span class="chip cf">⚡ Rápido</span>':""}${fdChip(b,i)}</div>
+ <div class="act"><button class="g" onclick="edit(${i})">✏️ Editar</button><button class="g" onclick="tog(${i})">${p?"▶️ Reanudar":"⏸ Pausar"}</button><button class="r" onclick="del(${i})">🗑 Borrar</button></div></div>`}))
  :'<div class="card empty"><div class="big">🔍</div><b>Aún no tienes bots</b><br>Crea el primero arriba y te avisaré por Telegram.</div>'}
 const apiF=()=>`https://api.github.com/repos/${REPO}/contents/data/results.json`;
 const safe=u=>/^https:\/\//.test(u||"")?u:"";
@@ -412,7 +426,7 @@ function qIn(v){clearTimeout(qt);qt=setTimeout(()=>{fQ=v.trim();renderFeed()},15
 function soCh(v){fSo=v;renderFeed()}
 const fmtR=v=>v<90?Math.max(0,Math.round(v))+" s":v<5400?Math.round(v/60)+" min":Math.round(v/3600)+" h";
 function ago(t){const m=Math.max(0,Math.round((Date.now()/1000-t)/60));return m<1?"ahora":m<60?"hace "+m+" min":m<1440?"hace "+Math.round(m/60)+" h":"hace "+Math.round(m/1440)+" d"}
-function setTab(x){const fd=x=="feed"||x=="arch"||x=="fav",sd=x=="stats";if(x!=tab){fKw="";fSp=""}tab=x;clearInterval(fiv);closeMenu();if(!$("#tabBots"))return;
+function setTab(x){const fd=x=="feed"||x=="arch"||x=="fav",sd=x=="stats";if(x!=tab){fKw="";fSp="";fFo=""}tab=x;clearInterval(fiv);closeMenu();if(!$("#tabBots"))return;
  $("#tabBots").classList.toggle("hide",x!="bots");$("#tabFeed").classList.toggle("hide",!fd);$("#tabStats").classList.toggle("hide",!sd);
  $("#tb1").classList.toggle("on",x=="bots");$("#tb2").classList.toggle("on",x=="feed");$("#tb3").classList.toggle("on",x=="arch");$("#tb4").classList.toggle("on",x=="fav");$("#tb5").classList.toggle("on",sd);$("#app").classList.toggle("f",fd||sd);
  if(fd&&TOK){loadFavs(true).then(()=>renderFeed());loadFeed();fiv=setInterval(()=>loadFeed(true),30000)}
@@ -449,9 +463,9 @@ function renderFeed(){if(tab=="stats"){renderStats();return}const A=tab=="arch",
   :chip("Todo",!fKw&&!fPl,"fKw='';fPl='';renderFeed()")+chip("🟢 Wallapop",fPl=="Wallapop","fPl=fPl=='Wallapop'?'':'Wallapop';renderFeed()")+chip("🟣 Vinted",fPl=="Vinted","fPl=fPl=='Vinted'?'':'Vinted';renderFeed()")
    +kws.map((k,i)=>chip(esc(nm[k]),fKw==k,"fKw=fKw==kws_[" +i+ "]?'':kws_[" +i+ "];renderFeed()")).join("");
  {const nc=pool.filter(x=>x.ch).length,nb=pool.filter(x=>x.pa).length;if((fSp=="ch"&&!nc)||(fSp=="pa"&&!nb))fSp="";
-  $("#fl").innerHTML+=(nc?chip("🔥 Chollos ("+nc+")",fSp=="ch","fSp=fSp=='ch'?'':'ch';renderFeed()"):"")+(nb?chip("📉 Bajadas ("+nb+")",fSp=="pa","fSp=fSp=='pa'?'':'pa';renderFeed()"):"")}
+  $("#fl").innerHTML+=fdChips(A||F,pool,byKw)+(nc?chip("🔥 Chollos ("+nc+")",fSp=="ch","fSp=fSp=='ch'?'':'ch';renderFeed()"):"")+(nb?chip("📉 Bajadas ("+nb+")",fSp=="pa","fSp=fSp=='pa'?'':'pa';renderFeed()"):"")}
  const it=(t,fn,nt)=>`<button class="${nt?"nt":"dg"}" onclick="closeMenu();${fn}">${t}</button>`,sd=x=>x.st=="sold"||x.st=="gone",nS=pool.filter(sd).length;
- const mi=F?"":(nS?it((hideSold?"👁 Mostrar":"🙈 Ocultar")+" vendidos ("+nS+")","toggleSold()",1)+it("🧹 Borrar vendidos ("+nS+")","clearFeed('sold')"):"")+(fKw?it("🗑 Vaciar «"+esc(nm[fKw])+"»","clearFeed('kw')"):"")+(A&&arch.length?it("🗑 Vaciar todos los archivados","clearFeed('arc')"):"")+(feed.length?it("🧹 Vaciar todo","clearFeed('all')"):"");
+ const mi=F?swBackMenu(it):(nS?it((hideSold?"👁 Mostrar":"🙈 Ocultar")+" vendidos ("+nS+")","toggleSold()",1)+it("🧹 Borrar vendidos ("+nS+")","clearFeed('sold')"):"")+(fKw?it("🗑 Vaciar «"+esc(nm[fKw])+"»","clearFeed('kw')"):"")+(A&&arch.length?it("🗑 Vaciar todos los archivados","clearFeed('arc')"):"")+(feed.length?it("🧹 Vaciar todo","clearFeed('all')"):"");
  $("#menu").innerHTML=mi;$("#mbtn").classList.toggle("hide",!mi);if(!mi)closeMenu();
  const ref=[];window.ref_=ref;
  const pin=x=>{const w=x.p!="Vinted",im=safe(x.im),vd=sd(x),nw=!vd&&Date.now()/1000-x.t<600,b=byKw.get(kk(x)),n=ref.push(x)-1,
@@ -460,7 +474,7 @@ function renderFeed(){if(tab=="stats"){renderStats();return}const A=tab=="arch",
   return`<div class="pin${vd?" sd":""}"><a href="${esc(safe(x.u)||"#")}" target="_blank" rel="noopener"><div class="ph${im?"":" noimg"}">${im?`<img loading="lazy" referrerpolicy="no-referrer" alt="" src="${esc(im)}" onerror="this.parentNode.classList.add('noimg');this.remove()">`:""}
   <span class="pr">${(+x.pr).toFixed(2).replace(/\.00$/,"")}€${x.pa?`<s>${(+x.pa).toFixed(2).replace(/\.00$/,"")}€</s>`:""}</span><span class="pl ${w?"pw":"pv"}">${w?"Wallapop":"Vinted"}</span><div class="tg">${nw?'<span class="nw">NUEVO</span>':""}${x.ch?`<span class="cho" title="${+x.ch}% por debajo de la mediana de tu rango (${Math.round(+x.md||0)}€)">🔥 −${+x.ch}%</span>`:""}${x.pa?`<span class="baj" title="Antes ${+x.pa}€">📉 −${Math.round((1-x.pr/x.pa)*100)}%</span>`:""}</div>${x.st=="sold"?'<div class="sdl"><span>VENDIDO</span></div>':x.st=="gone"?'<div class="sdl"><span class="gn">NO DISPONIBLE</span></div>':x.st=="reserved"?'<span class="rs">RESERVADO</span>':""}</div>
   <div class="pb"><b>${esc(x.n)}</b><small>${esc(x.kw)} · ${ago(x.t)}${lt}${x.pub&&x.t>=x.pub?` · <span title="Tiempo entre que se publicó y que el bot lo vio">⏱ ${fmtR(x.t-x.pub)}</span>`:""}</small></div></a>${F?"":`<button class="xb" title="Quitar de novedades" aria-label="Quitar de novedades" onclick="delItem(${n})">🗑</button>`}<button class="fvb${favSet.has(x.u)?" on":""}${F?" solo":""}" title="${favSet.has(x.u)?"Quitar de favoritos":"Guardar en favoritos"}" aria-label="Favorito" onclick="toggleFav(${n})">${favSet.has(x.u)?"★":"☆"}</button></div>`};
- const L=pool.filter(x=>(!fKw||kk(x)==fKw)&&(A||F||!fPl||x.p==fPl)&&!(hideSold&&sd(x))&&(!fSp||(fSp=="ch"?x.ch:x.pa))&&qOk(x)),cur=[],old=new Map();
+ const L=pool.filter(x=>(!fKw||kk(x)==fKw)&&(A||F||!fFo||fdOf(x,byKw)==fFo)&&(A||F||!fPl||x.p==fPl)&&!(hideSold&&sd(x))&&(!fSp||(fSp=="ch"?x.ch:x.pa))&&qOk(x)),cur=[],old=new Map();
  for(const x of L){const b=byKw.get(kk(x));
   if(A||F||!b||!x.f||x.f==fKey(b))cur.push(x);
   else{const k=kk(x)+"\u0001"+x.f;if(!old.has(k))old.set(k,{kw:x.kw,f:x.f,it:[]});old.get(k).it.push(x)}}
@@ -508,18 +522,18 @@ function cancelEdit(){ed=null;$("#kw").value="";$("#mn").value=0;$("#mx").value=
 function tog(i){if(ed!==null)cancelEdit();cfg[i].status=cfg[i].status=="paused"?"running":"paused";push("pausar/reanudar")}
 async function del(i){if(ed!==null)cancelEdit();const b=cfg[i];if(!b)return;if(await ask("¿Borrar este bot?","Se eliminará «"+b.keywords+"» y dejarás de recibir sus avisos. Sus anuncios pasarán a Novedades › Archivados.","Borrar")){const j=cfg.indexOf(b);if(j<0)return;cfg.splice(j,1);push("borrar bot")}}
 document.addEventListener("keydown",e=>{if(e.key=="Enter"){if(!$("#lock").classList.contains("hide"))enter();else if(document.activeElement&&["kw","mn","mx","ex"].includes(document.activeElement.id))add()}});
-/* ================= Modo swipe (tipo Tinder): ← quitar · → guardar en favoritos · ↑ luego =================
+/* ================= Modo swipe (tipo Tinder): ← quitar · → se queda en Novedades · ★ / ↑ favorito =================
    Las decisiones se acumulan y se suben al repo por lotes (data/favorites.json y data/results.json). */
 let SW=null,swQ=Promise.resolve();
 const swK=x=>String(x.kw).toLowerCase()+"\u0001"+x.id,swRM=()=>matchMedia("(prefers-reduced-motion:reduce)").matches,
- swCnt=S=>{let d=0,f=0;S.intent.forEach(v=>{if(v=="del")d++;else if(v=="fav")f++});return{del:d,fav:f}},
+ swCnt=S=>{let d=0,k=0,f=0;S.intent.forEach(v=>{if(v=="del")d++;else if(v=="keep")k++;else if(v=="fav")f++});return{del:d,keep:k,fav:f}},
  swPend=S=>S.items.filter(x=>(S.intent.get(swK(x))||null)!==(S.applied.get(swK(x))||null));
 /* botón de entrada, se pinta desde renderFeed() con la lista ya filtrada */
 function swOffer(L,sd,favSet,F){const el=$("#swb");if(!el)return;
- const rev=(F?[]:L.filter(x=>!sd(x)&&!favSet.has(x.u))).sort(cmpSo);window.swPool_=rev;
+ const rev=(F?[]:L.filter(x=>!sd(x)&&!x.rv&&!favSet.has(x.u))).sort(cmpSo);window.swPool_=rev;
  el.innerHTML=rev.length?`<button class="swb" onclick="swOpen()"><span class="swi">🃏</span><span class="swbt"><b>Modo swipe</b><small>Desliza para quitar o guardar</small></span><span class="swn">${rev.length}</span></button>`:""}
 function swOpen(){const pool=(window.swPool_||[]).slice();if(!pool.length)return;
- SW={items:pool,deck:pool.slice(),i:0,intent:new Map(),applied:new Map(),hist:[],skipped:[],map:new Map(),tm:0,saving:false,err:false,fails:0,wig:false};
+ SW={items:pool,deck:pool.slice(),i:0,intent:new Map(),applied:new Map(),hist:[],map:new Map(),tm:0,saving:false,err:false,fails:0,wig:false};
  let first=false;try{first=!localStorage.getItem("wbsw");localStorage.setItem("wbsw","1")}catch(e){}
  SW.wig=first&&!swRM();
  $("#swdeck").innerHTML="";$("#swst").style.setProperty("--k",0);
@@ -528,18 +542,18 @@ function swOpen(){const pool=(window.swPool_||[]).slice();if(!pool.length)return
 function swHide(){const o=$("#sw");if(o)o.classList.add("hide");document.body.classList.remove("swo")}
 function swClose(){const S=SW;if(!S)return;swHide();clearTimeout(S.tm);S.map.forEach(e=>e.remove());S.map.clear();
  /* vista optimista: lo quitado o guardado desaparece ya, sin esperar al repo */
- const gone=new Set();S.items.forEach(x=>{if(S.intent.get(swK(x)))gone.add(swK(x))});
- if(gone.size){feed=feed.filter(y=>!gone.has(swK(y)));
+ const gone=new Set(),rv=new Set();S.items.forEach(x=>{const v=S.intent.get(swK(x));if(v=="del")gone.add(swK(x));else if(v)rv.add(swK(x))});
+ if(gone.size||rv.size){feed=feed.filter(y=>!gone.has(swK(y))).map(y=>rv.has(swK(y))?{...y,rv:1}:y);
   S.items.forEach(x=>{if(S.intent.get(swK(x))=="fav"&&!favs.some(f=>f.u==x.u))favs=[{...x,fav:Math.floor(Date.now()/1000)},...favs]})}
  renderFeed();
- swFlush(S).then(()=>{const c=swCnt(S);if(S.err)msg("No se pudo guardar. Reintentando…",1);else if(c.del+c.fav)msg("Listo: "+c.del+" quitados · "+c.fav+" guardados ✓")})}
+ swFlush(S).then(()=>{const c=swCnt(S);if(S.err)msg("No se pudo guardar. Reintentando…",1);else if(c.del+c.keep+c.fav)msg("Listo: "+c.del+" quitados · "+c.fav+" en favoritos ✓")})}
 function swCardEl(x,idx){const w=x.p!="Vinted",im=safe(x.im),el=document.createElement("div"),
  cs=String(x.lg||"").split(",").filter(Boolean),fl=cs.map(c=>c=="?"?"🌐?":lflag(c)).join(" ");
  el.className="swc";el.dataset.p="3";el.dataset.i=idx;
  el.innerHTML=`<div class="swm${im?"":" noimg"}">${im?`<img alt="" draggable="false" referrerpolicy="no-referrer" src="${esc(im)}" onerror="this.parentNode.classList.add('noimg');this.remove()">`:""}</div><div class="swtint"></div>
 <div class="swtop"><span class="swpl ${w?"pw":"pv"}">${w?"Wallapop":"Vinted"}</span>${x.ch?`<span class="cho">🔥 −${+x.ch}%</span>`:""}${x.pa?`<span class="baj">📉 −${Math.round((1-x.pr/x.pa)*100)}%</span>`:""}${x.st=="reserved"?'<span class="rsv">Reservado</span>':""}<a class="swlk" href="${esc(safe(x.u)||"#")}" target="_blank" rel="noopener" onpointerdown="event.stopPropagation()">Ver anuncio ↗</a></div>
 <div class="swinfo"><div class="swpr">${eur(x.pr)}${+x.pa?`<s>${eur(x.pa)}</s>`:""}</div><b class="swnm">${esc(x.n)}</b><small>${esc(x.kw)} · ${ago(x.t)}${fl?" · "+fl:""}</small></div>
-<span class="sts stg">GUARDAR</span><span class="sts stq">QUITAR</span><span class="sts stl">LUEGO</span>`;
+<span class="sts stg">SE QUEDA</span><span class="sts stq">QUITAR</span><span class="sts stl">★ FAVORITO</span>`;
  swBind(el);return el}
 /* mantiene en pantalla la tarjeta actual y las 3 siguientes (la última invisible, para precargar su foto) */
 function swSync(){const S=SW,dk=$("#swdeck"),n=S.deck.length;
@@ -559,8 +573,8 @@ function swBind(el){let d=null;
   let vx=0,vy=0;if(t.length>1){const a=t[0],b=t[t.length-1],dt=Math.max(1,b[0]-a[0]);vx=(b[1]-a[1])/dt;vy=(b[2]-a[2])/dt}
   const TH=Math.min(110,innerWidth*.26);let act=null;
   if(e.type!="pointercancel"){
-   if(Math.abs(dy)>Math.abs(dx)*1.2){if(dy<-TH*.8||(vy<-.6&&dy<-30))act="skip"}
-   else if(dx>TH||(vx>.6&&dx>30))act="fav";else if(dx<-TH||(vx<-.6&&dx<-30))act="del"}
+   if(Math.abs(dy)>Math.abs(dx)*1.2){if(dy<-TH*.8||(vy<-.6&&dy<-30))act="fav"}
+   else if(dx>TH||(vx>.6&&dx>30))act="keep";else if(dx<-TH||(vx<-.6&&dx<-30))act="del"}
   if(act)swDecide(act,dx,dy);else swReset(el)};
  el.addEventListener("pointerup",end);el.addEventListener("pointercancel",end);
  el.addEventListener("animationend",()=>el.classList.remove("wig"))}
@@ -574,33 +588,32 @@ function swReset(el){el.style.transform="";["stg","stq","stl"].forEach(c=>el.que
 function swBtn(a){const S=SW;if(S&&S.i<S.deck.length)swDecide(a,0,0)}
 function swDecide(act,dx,dy){const S=SW;if(!S||S.i>=S.deck.length)return;
  const x=S.deck[S.i],el=S.map.get(S.i);S.hist.push({i:S.i,act,x});
- if(act=="skip")S.skipped.push(x);else S.intent.set(swK(x),act);
+ S.intent.set(swK(x),act);
  if(el){S.map.delete(S.i);const W=Math.max(innerWidth,600);
-  el.querySelector(act=="fav"?".stg":act=="del"?".stq":".stl").style.opacity=1;
+  el.querySelector(act=="keep"?".stg":act=="del"?".stq":".stl").style.opacity=1;
   el.dataset.p="out";
-  el.style.transform=`translate(${act=="fav"?W:act=="del"?-W:dx}px,${act=="skip"?-innerHeight:dy+40}px) rotate(${act=="fav"?22:act=="del"?-22:0}deg)`;el.style.opacity="0";
+  el.style.transform=`translate(${act=="keep"?W:act=="del"?-W:dx}px,${act=="fav"?-innerHeight:dy+40}px) rotate(${act=="keep"?22:act=="del"?-22:0}deg)`;el.style.opacity="0";
   setTimeout(()=>el.remove(),swRM()?0:420)}
  S.i++;$("#swst").style.setProperty("--k",0);swSync();swUi();swSched();
  if(TOK)bump();if(navigator.vibrate)navigator.vibrate(8)}
 function swUndo(){const S=SW,h=S&&S.hist.pop();if(!h)return;
- if(h.act=="skip"){const j=S.skipped.lastIndexOf(h.x);if(j>=0)S.skipped.splice(j,1)}else S.intent.delete(swK(h.x));
+ S.intent.delete(swK(h.x));
  document.querySelectorAll('.swc[data-p="out"]').forEach(e=>{if(+e.dataset.i==h.i)e.remove()});
  S.i=h.i;swSync();const el=S.map.get(S.i);
  if(el){const W=Math.max(innerWidth,600);el.style.transition="none";
-  el.style.transform=`translate(${h.act=="fav"?W:h.act=="del"?-W:0}px,${h.act=="skip"?-innerHeight*.6:0}px) rotate(${h.act=="fav"?20:h.act=="del"?-20:0}deg)`;el.style.opacity="0";
+  el.style.transform=`translate(${h.act=="keep"?W:h.act=="del"?-W:0}px,${h.act=="fav"?-innerHeight*.6:0}px) rotate(${h.act=="keep"?20:h.act=="del"?-20:0}deg)`;el.style.opacity="0";
   void el.offsetWidth;el.style.transition="";el.style.transform="";el.style.opacity=""}
  swUi();swSched()}
-function swReview(){const S=SW;S.deck=S.skipped.slice();S.skipped=[];S.i=0;S.hist=[];S.map.forEach(e=>e.remove());S.map.clear();swSync();swUi()}
 function swUi(){const S=SW,n=S.deck.length,end=S.i>=n,c=swCnt(S),x=S.deck[S.i];
  $("#swbar").style.width=(n?Math.min(100,S.i/n*100):0)+"%";$("#swct").textContent=(end?n:S.i+1)+" / "+n;
- [["#swbn",c.del],["#swfn",c.fav],["#swln",S.skipped.length]].forEach(([s,v])=>{const e=$(s);e.textContent=v;e.classList.toggle("hide",!v)});
- $("#swno").disabled=$("#swok").disabled=$("#swlt").disabled=end;$("#swun").disabled=!S.hist.length;
- $("#swlive").textContent=end?"Has terminado la ronda":"Anuncio "+(S.i+1)+" de "+n+": "+x.n+", "+eur(x.pr);
+ [["#swbn",c.del],["#swfn",c.fav],["#swkn",c.keep]].forEach(([s,v])=>{const e=$(s);e.textContent=v;e.classList.toggle("hide",!v)});
+ $("#swno").disabled=$("#swok").disabled=$("#swfv").disabled=end;$("#swun").disabled=!S.hist.length;
+ $("#swlive").textContent=end?"Has terminado":"Anuncio "+(S.i+1)+" de "+n+": "+x.n+", "+eur(x.pr);
  if(end)swEnd();swSt(S)}
-function swEnd(){const S=SW,c=swCnt(S),k=S.skipped.length;
- $("#swend").innerHTML=`<div class="big">${k?"🃏":"🎉"}</div><h2>${k?"Ronda terminada":"Todo revisado"}</h2><p>Resumen de esta sesión</p>
-<div class="swsum"><div><b>${c.del}</b><span>quitados</span></div><div><b>${c.fav}</b><span>guardados</span></div><div><b>${k}</b><span>para luego</span></div></div>
-${k?`<button onclick="swReview()">Repasar los ${k} pendientes</button>`:""}${c.fav?`<button class="g" onclick="swClose();setTab('fav')">⭐ Ver favoritos</button>`:""}<button class="g" onclick="swClose()">Volver a novedades</button>`}
+function swEnd(){const S=SW,c=swCnt(S);
+ $("#swend").innerHTML=`<div class="big">🎉</div><h2>Todo revisado</h2><p>Resumen de esta sesión</p>
+<div class="swsum"><div><b>${c.del}</b><span>quitados</span></div><div><b>${c.keep}</b><span>se quedan</span></div><div><b>${c.fav}</b><span>favoritos</span></div></div>
+${c.fav?`<button onclick="swClose();setTab('fav')">⭐ Ver favoritos</button>`:""}<button class="g" onclick="swClose()">Volver a novedades</button>`}
 function swSt(S){if(S!==SW)return;const e=$("#swsv"),n=swPend(S).length;e.className="swsv"+(S.err?" er":"");
  e.textContent=S.err?"⚠ No se pudo guardar. Reintentando…":S.saving?"Guardando…":n?"Cambios pendientes…":S.applied.size?"Todo guardado ✓":""}
 function swSched(){const S=SW;clearTimeout(S.tm);if(swPend(S).length>=6)swFlush(S);else S.tm=setTimeout(()=>swFlush(S),2200);swSt(S)}
@@ -629,20 +642,83 @@ async function swRun(S){const ch=swPend(S);
    return chg?out:items},"favoritos [skip ci]");
   if(!rf)throw 0;favs=rf.items;favSha=rf.sha;
   const rr=await swEdit("results",items=>{let out=items,chg=false;
-   for(const x of ch){const w=snap.get(swK(x)),h=have(x),gone=w=="del"||w=="fav",was=h=="del"||h=="fav",
-     same=y=>y.id==x.id&&String(y.kw).toLowerCase()==String(x.kw).toLowerCase();
-    if(gone&&!was){if(out.some(same)){out=out.filter(y=>!same(y));chg=true}}
-    else if(!gone&&was){if(!out.some(same)){out=[x,...out];chg=true}}}
-   return chg?out:items},"limpiar novedades [skip ci]");
+   for(const x of ch){const w=snap.get(swK(x)),h=have(x),same=y=>y.id==x.id&&String(y.kw).toLowerCase()==String(x.kw).toLowerCase(),i=out.findIndex(same);
+    if(w=="del"){if(i>=0){out=out.filter((_,j)=>j!=i);chg=true}}
+    else if(i<0){if(h=="del"){out=[w?{...x,rv:1}:x,...out];chg=true}}
+    else if(!!out[i].rv!==!!w){const z={...out[i]};if(w)z.rv=1;else delete z.rv;out=out.map((o,j)=>j==i?z:o);chg=true}}
+   return chg?out:items},"novedades revisadas [skip ci]");
   if(!rr)throw 0;feed=rr.items;feedSha=rr.sha;
   ch.forEach(x=>S.applied.set(swK(x),snap.get(swK(x))));S.fails=0;S.err=false;
  }catch(e){S.err=true;S.fails++;if(S.fails<6)S.tm=setTimeout(()=>swFlush(S),7000)}
  S.saving=false;swSt(S);
  if(!S.err){if($("#sw").classList.contains("hide"))renderFeed();if(swPend(S).length)swSched()}}
 document.addEventListener("keydown",e=>{if(!SW||$("#sw").classList.contains("hide")||!$("#mod").classList.contains("hide"))return;
- const k=e.key;if(k=="ArrowLeft")swBtn("del");else if(k=="ArrowRight")swBtn("fav");else if(k=="ArrowUp")swBtn("skip");
+ const k=e.key;if(k=="ArrowLeft")swBtn("del");else if(k=="ArrowRight")swBtn("keep");else if(k=="ArrowUp"||k=="f"||k=="F")swBtn("fav");
  else if(k=="z"||k=="Z"||k=="Backspace")swUndo();else if(k=="Escape")swClose();else return;e.preventDefault()});
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&SW&&swPend(SW).length)swFlush(SW)});
 addEventListener("beforeunload",e=>{if(SW&&swPend(SW).length){e.preventDefault();e.returnValue=""}});
+/* ---- devolver a Novedades lo que se guardó en favoritos sin querer (menú ⋯ de la pestaña Favoritos) ---- */
+function swBackMenu(it){const now=Date.now()/1000,n1=favs.filter(f=>now-(f.fav||0)<3600).length,n24=favs.filter(f=>now-(f.fav||0)<86400).length;
+ return(n1?it("↩ Devolver a Novedades los guardados en la última hora ("+n1+")","backFavs(3600)",1):"")+(n24&&n24!=n1?it("↩ Devolver a Novedades los guardados en las últimas 24 h ("+n24+")","backFavs(86400)",1):"")}
+async function backFavs(sec){const now=Date.now()/1000,sel=favs.filter(f=>now-(f.fav||0)<sec);if(!sel.length)return;
+ if(!await ask("¿Devolver "+sel.length+" a Novedades?","Dejarán de estar en Favoritos y volverán a Novedades para que los revises otra vez.","Devolver"))return;
+ msg("Moviendo…");const urls=new Set(sel.map(f=>f.u));
+ try{const rf=await swEdit("favorites",items=>{const out=items.filter(f=>!urls.has(f.u));return out.length==items.length?items:out},"favoritos [skip ci]");if(!rf)throw 0;favs=rf.items;favSha=rf.sha;
+  const rr=await swEdit("results",items=>{const have=new Set(items.map(swK));let chg=false;
+   let out=items.map(y=>{if(y.rv&&urls.has(y.u)){chg=true;const z={...y};delete z.rv;return z}return y});
+   const add=sel.filter(f=>!have.has(swK(f))).map(f=>{const z={...f};delete z.fav;delete z.rv;return z});
+   if(add.length){out=[...add,...out];chg=true}return chg?out:items},"novedades [skip ci]");if(!rr)throw 0;
+  feed=rr.items;feedSha=rr.sha;renderFeed();msg("Devueltos a Novedades ✓")}catch(e){msg("No se pudo mover. Inténtalo de nuevo",1)}}
+/* ================= Carpetas de bots (se guardan en data/folders.json; el bot de Python no las toca) ================= */
+let FOLD={folders:[],map:{}},fFo="",fsH=[];
+const fdOf=(x,byKw)=>{const b=byKw.get(String(x.kw).toLowerCase());return b?(FOLD.map[b.id]||""):""},
+ fdCol=()=>{try{return new Set(JSON.parse(localStorage.getItem("wbfc")||"[]"))}catch(e){return new Set()}};
+function fdName(b){const f=FOLD.folders.find(f=>f.id==FOLD.map[b.id]);return f?f.name:""}
+function fdChip(b,i){return FOLD.folders.length?`<button class="chip fdc" title="Mover a una carpeta" onclick="moveBot(${i})">📁 ${esc(fdName(b)||"Sin carpeta")}</button>`:""}
+function fdChips(skip,pool,byKw){if(skip||!FOLD.folders.length)return"";
+ if(fFo&&!FOLD.folders.some(f=>f.id==fFo))fFo="";
+ return FOLD.folders.map(f=>{const n=pool.filter(x=>fdOf(x,byKw)==f.id).length;
+  return n?`<button class="${fFo==f.id?"on":""}" onclick="fFo=fFo=='${f.id}'?'':'${f.id}';renderFeed()">📁 ${esc(f.name)} (${n})</button>`:""}).join("")}
+function fdGroup(arr){const fs=FOLD.folders,col=fdCol(),bar=`<div class="fbar"><button class="g" onclick="newFolder()">📁 Nueva carpeta</button></div>`;
+ if(!fs.length)return bar+arr.join("");
+ const by={};cfg.forEach((b,i)=>{const f=fs.some(x=>x.id==FOLD.map[b.id])?FOLD.map[b.id]:"";(by[f]=by[f]||[]).push(i)});
+ let out=bar;
+ fs.forEach(f=>{const ix=by[f.id]||[],act=ix.filter(i=>cfg[i].status!="paused").length,c=col.has(f.id);
+  out+=`<div class="fh"><button class="g fht" onclick="togF('${f.id}')" aria-expanded="${!c}"><span>${c?"▸":"▾"}</span>📁 <b>${esc(f.name)}</b><small>${ix.length} bot${ix.length==1?"":"s"}${ix.length?" · "+act+" activo"+(act==1?"":"s"):""}</small></button><button class="g fhm" aria-label="Opciones de la carpeta" onclick="folderMenu('${f.id}')">⋯</button></div>`;
+  if(!c)out+=ix.length?ix.map(i=>arr[i]).join(""):`<div class="fe">Carpeta vacía. Usa el 📁 de un bot para moverlo aquí.</div>`});
+ if((by[""]||[]).length)out+=`<div class="fh"><div class="fht static">Sin carpeta<small>${by[""].length}</small></div></div>`+by[""].map(i=>arr[i]).join("");
+ return out}
+function togF(id){const s=fdCol();s.has(id)?s.delete(id):s.add(id);try{localStorage.setItem("wbfc",JSON.stringify([...s]))}catch(e){}render()}
+async function loadFolders(){try{const r=await fetch(apiD("folders"),{headers:hd(),cache:"no-store"});
+ if(r.status==404)FOLD={folders:[],map:{}};else if(r.ok){const d=rd(await r.json())||{};FOLD={folders:d.folders||[],map:d.map||{}}}else return}catch(e){return}
+ render();if(tab!="bots")renderFeed()}
+async function saveFolders(mut){msg("Guardando…");
+ for(let n=0;n<3;n++){const r=await fetch(apiD("folders"),{headers:hd(),cache:"no-store"});let sha=null,d={folders:[],map:{}};
+  if(r.status!=404){if(!r.ok)break;const j=await r.json();sha=j.sha;d=rd(j)||d;d.folders=d.folders||[];d.map=d.map||{}}
+  mut(d);if(cfgOk)Object.keys(d.map).forEach(k=>{if(!cfg.some(b=>b.id==k)||!d.folders.some(f=>f.id==d.map[k]))delete d.map[k]});
+  const b={message:"carpetas [skip ci]",content:btoa(unescape(encodeURIComponent(JSON.stringify(d,null,1))))};if(sha)b.sha=sha;
+  const w=await fetch(apiD("folders"),{method:"PUT",headers:hd(),body:JSON.stringify(b)});
+  if(w.ok){FOLD=d;render();if(tab!="bots")renderFeed();msg("Guardado ✓");return true}
+  if(w.status!=409&&w.status!=422)break}
+ msg("No se pudieron guardar las carpetas",1);return false}
+const fdId=()=>"f"+Math.random().toString(36).slice(2,8);
+function newFolderWith(name,botId){const id=fdId();return saveFolders(d=>{if(!d.folders.some(f=>f.id==id))d.folders.push({id,name:name.slice(0,30)});if(botId)d.map[botId]=id})}
+function setFolder(botId,fid){return saveFolders(d=>{if(fid)d.map[botId]=fid;else delete d.map[botId]})}
+function fsOpen(title,html,hs){fsH=hs;$("#fst").textContent=title;$("#fsb").innerHTML=html;const o=$("#fsh");o.classList.remove("hide");o.onclick=e=>{if(e.target===o)fsClose()};
+ const f=$("#fsb input")||$("#fsb button");if(f)f.focus()}
+function fsClose(){$("#fsh").classList.add("hide")}
+function newFolder(){const hs=[],mk=()=>{const n=$("#fsi").value.trim();if(!n)return;fsClose();newFolderWith(n)};hs.push(mk);
+ fsOpen("Nueva carpeta",`<div class="fsn"><input id="fsi" maxlength="30" placeholder="Nombre, p. ej. Layton" autocomplete="off" onkeydown="if(event.key=='Enter')fsH[0]()"><button onclick="fsH[0]()">Crear</button></div>`,hs)}
+function moveBot(i){const b=cfg[i],cur=FOLD.map[b.id]||"",hs=[],H=f=>"fsH["+(hs.push(f)-1)+"]()";
+ const mk=()=>{const n=$("#fsi").value.trim();if(!n)return;fsClose();newFolderWith(n,b.id)};
+ let h=FOLD.folders.map(f=>`<button class="g fsb${f.id==cur?" on":""}" onclick="${H(()=>{fsClose();setFolder(b.id,f.id)})}">📁 ${esc(f.name)}${f.id==cur?" ✓":""}</button>`).join("");
+ if(cur)h+=`<button class="g fsb" onclick="${H(()=>{fsClose();setFolder(b.id,"")})}">Sin carpeta</button>`;
+ h+=`<div class="fsn"><input id="fsi" maxlength="30" placeholder="Nueva carpeta…" autocomplete="off" onkeydown="if(event.key=='Enter')${H(mk)}"><button onclick="${H(mk)}">Crear y mover</button></div>`;
+ fsOpen("Mover «"+b.keywords+"» a…",h,hs)}
+function folderMenu(id){const f=FOLD.folders.find(x=>x.id==id);if(!f)return;const hs=[],H=g=>"fsH["+(hs.push(g)-1)+"]()";
+ const rn=()=>{const n=$("#fsi").value.trim();if(!n)return;fsClose();saveFolders(d=>{const x=d.folders.find(y=>y.id==id);if(x)x.name=n.slice(0,30)})},
+  dl=async()=>{fsClose();if(await ask("¿Eliminar «"+f.name+"»?","Los bots de esta carpeta no se borran: pasan a «Sin carpeta».","Eliminar"))saveFolders(d=>{d.folders=d.folders.filter(y=>y.id!=id)})};
+ fsOpen("Carpeta",`<div class="fsn"><input id="fsi" maxlength="30" value="${esc(f.name)}" autocomplete="off" onkeydown="if(event.key=='Enter')${H(rn)}"><button onclick="${H(rn)}">Renombrar</button></div><button class="r" onclick="${H(dl)}">🗑 Eliminar carpeta</button>`,hs)}
+document.addEventListener("keydown",e=>{if(e.key=="Escape"&&!$("#fsh").classList.contains("hide")){e.preventDefault();e.stopPropagation();fsClose()}},true);
 showLock();
 </script></body></html>
