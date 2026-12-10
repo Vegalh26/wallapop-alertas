@@ -240,6 +240,6 @@
     "lang_mode": "off",
     "langs": [],
     "exclude": [],
-    "fast": false
+    "fast": true
   }
 ]
